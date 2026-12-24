@@ -23,6 +23,8 @@ Open-source packages for Arabic/MENA **Laravel** and **Next.js / TypeScript** de
 
 | Package | Ecosystem | Purpose | Registry |
 | :--- | :--- | :--- | :--- |
+| **[rtlguard](https://github.com/mohmad-dev/rtlguard)** | Next.js / Laravel / CI | Automated RTL, CSS logical properties, safe bidi & i18n CI checker | GitHub |
+| **[envpilot](https://github.com/mohmad-dev/envpilot)** | Next.js / Laravel / CI | Zero-dependency `.env` auditor, secret leak & env drift checker | GitHub |
 | **[laravel-idempotency](https://github.com/mohmad-dev/laravel-idempotency)** | Laravel 10/11/12 | IETF `Idempotency-Key` middleware with lock & replay protection | GitHub |
 | **[laravel-stateflow](https://github.com/mohmad-dev/laravel-stateflow)** | Laravel 10/11/12 | PHP 8.1+ Enum-backed Eloquent state machine with guards & hooks | GitHub |
 | **[webhook-verify](https://github.com/mohmad-dev/webhook-verify)** | TypeScript / Edge | Web Crypto webhook verification (Stripe, GitHub, Shopify, Slack) | GitHub |
