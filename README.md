@@ -23,6 +23,9 @@ Open-source packages for Arabic/MENA **Laravel** and **Next.js / TypeScript** de
 
 | Package | Ecosystem | Purpose | Registry |
 | :--- | :--- | :--- | :--- |
+| **[laravel-idempotency](https://github.com/mohmad-dev/laravel-idempotency)** | Laravel 10/11/12 | IETF `Idempotency-Key` middleware with lock & replay protection | GitHub |
+| **[laravel-stateflow](https://github.com/mohmad-dev/laravel-stateflow)** | Laravel 10/11/12 | PHP 8.1+ Enum-backed Eloquent state machine with guards & hooks | GitHub |
+| **[webhook-verify](https://github.com/mohmad-dev/webhook-verify)** | TypeScript / Edge | Web Crypto webhook verification (Stripe, GitHub, Shopify, Slack) | GitHub |
 | **[arabify](https://github.com/mohmad-dev/arabify)** | Laravel 10/11/12 | Arabic text normalization, digits, ArabPhone, `searchArabic` | [Packagist](https://packagist.org/packages/mohmad-dev/arabify) |
 | **[laravel-egypt-pay](https://github.com/mohmad-dev/laravel-egypt-pay)** | Laravel 10/11/12 | Unified Paymob, Fawry & Kashier adapter + `FakeDriver` | [Packagist](https://packagist.org/packages/mohmad-dev/laravel-egypt-pay) |
 | **[laravel-whatsapp-otp](https://github.com/mohmad-dev/laravel-whatsapp-otp)** | Laravel 10/11/12 | Hashed WhatsApp Cloud API OTPs with rate limiting | [Packagist](https://packagist.org/packages/mohmad-dev/laravel-whatsapp-otp) |
