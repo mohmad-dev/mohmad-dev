@@ -25,20 +25,20 @@ Open-source packages for Arabic/MENA **Laravel** and **Next.js / TypeScript** de
 | :--- | :--- | :--- | :--- |
 | **[rtlguard](https://github.com/mohmad-dev/rtlguard)** | Next.js / Laravel / CI | Automated RTL, CSS logical properties, safe bidi & i18n CI checker | GitHub |
 | **[envpilot](https://github.com/mohmad-dev/envpilot)** | Next.js / Laravel / CI | Zero-dependency `.env` auditor, secret leak & env drift checker | GitHub |
-| **[laravel-idempotency](https://github.com/mohmad-dev/laravel-idempotency)** | Laravel 10/11/12 | IETF `Idempotency-Key` middleware with lock & replay protection | GitHub |
-| **[laravel-stateflow](https://github.com/mohmad-dev/laravel-stateflow)** | Laravel 10/11/12 | PHP 8.1+ Enum-backed Eloquent state machine with guards & hooks | GitHub |
+| **[laravel-idempotency](https://github.com/mohmad-dev/laravel-idempotency)** | Laravel 10/11/12 | IETF `Idempotency-Key` middleware with lock & replay protection | [Packagist](https://packagist.org/packages/mohmad-dev/laravel-idempotency) |
+| **[laravel-stateflow](https://github.com/mohmad-dev/laravel-stateflow)** | Laravel 10/11/12 | PHP 8.1+ Enum-backed Eloquent state machine with guards & hooks | [Packagist](https://packagist.org/packages/mohmad-dev/laravel-stateflow) |
 | **[webhook-verify](https://github.com/mohmad-dev/webhook-verify)** | TypeScript / Edge | Web Crypto webhook verification (Stripe, GitHub, Shopify, Slack) | GitHub |
 | **[arabify](https://github.com/mohmad-dev/arabify)** | Laravel 10/11/12 | Arabic text normalization, digits, ArabPhone, `searchArabic` | [Packagist](https://packagist.org/packages/mohmad-dev/arabify) |
+| **[arabify-js](https://github.com/mohmad-dev/arabify-js)** | TypeScript | Zero-dependency Arabic text normalization, numeral conversion, Arab phone validation, SEO slugify & smart Arabic search | [npm](https://www.npmjs.com/package/@mohmad-dev/arabify-js) |
 | **[laravel-egypt-pay](https://github.com/mohmad-dev/laravel-egypt-pay)** | Laravel 10/11/12 | Unified Paymob, Fawry & Kashier adapter + `FakeDriver` | [Packagist](https://packagist.org/packages/mohmad-dev/laravel-egypt-pay) |
 | **[laravel-whatsapp-otp](https://github.com/mohmad-dev/laravel-whatsapp-otp)** | Laravel 10/11/12 | Hashed WhatsApp Cloud API OTPs with rate limiting | [Packagist](https://packagist.org/packages/mohmad-dev/laravel-whatsapp-otp) |
 | **[laravel-arabic-invoices](https://github.com/mohmad-dev/laravel-arabic-invoices)** | Laravel 10/11/12 | RTL Arabic HTML invoices & ZATCA Phase 1 TLV QR | [Packagist](https://packagist.org/packages/mohmad-dev/laravel-arabic-invoices) |
 | **[laravel-arabic-numbers](https://github.com/mohmad-dev/laravel-arabic-numbers)** | Laravel 10/11/12 | Arabic number & currency spelling (Tafqeet) | [Packagist](https://packagist.org/packages/mohmad-dev/laravel-arabic-numbers) |
 | **[laravel-egypt-id](https://github.com/mohmad-dev/laravel-egypt-id)** | Laravel 10/11/12 | Egyptian 14-digit National ID validator & parser | [Packagist](https://packagist.org/packages/mohmad-dev/laravel-egypt-id) |
-| **[arabify-js](https://github.com/mohmad-dev/arabify-js)** | TypeScript / Next.js | Arabic normalization, digits, validation & SEO slugify | GitHub |
-| **[next-rtl-kit](https://github.com/mohmad-dev/next-rtl-kit)** | Next.js / React | `DirectionProvider`, Arab currency & Hijri date formatters | GitHub |
-| **[ar-faker](https://github.com/mohmad-dev/ar-faker)** | TypeScript | Deterministic Arabic fake data generator (8 Arab markets) | GitHub |
-| **[arabic-slugify-cli](https://github.com/mohmad-dev/arabic-slugify-cli)** | TypeScript / CLI | Arabic SEO slug generator & CLI with transliteration | GitHub |
-| **[egypt-id-js](https://github.com/mohmad-dev/egypt-id-js)** | TypeScript | Egyptian National ID parser & validator | GitHub |
-| **[laravel-sanctum-next-starter](https://github.com/mohmad-dev/laravel-sanctum-next-starter)** | Full-Stack Starter | Laravel Sanctum SPA auth + Next.js App Router RTL starter | GitHub |
-
-I am currently open to open-source collaboration. Feel free to explore my repositories, open an issue, or reach out through my portfolio.
+| **[arabic-helpers](https://github.com/mohmad-dev/arabic-helpers)** | PHP | Arabic text, phone, money and date helpers (82 tests) | [Packagist](https://packagist.org/packages/mohmad-dev/arabic-helpers) |
+| **[arabic-helpers-js](https://github.com/mohmad-dev/arabic-helpers-js)** | TypeScript | TypeScript port of arabic-helpers (82 tests) | GitHub |
+| **[shipproof](https://github.com/mohmad-dev/shipproof)** | TypeScript / CI | Pre-ship release readiness gate and proof receipt generator | GitHub |
+| **[bug2fix](https://github.com/mohmad-dev/bug2fix)** | TypeScript / CLI | Stack trace parser, bug classifier and fix-plan generator | GitHub |
+| **[changeradar](https://github.com/mohmad-dev/changeradar)** | TypeScript / CI | Breaking-change and migration risk analyzer for Git diffs | GitHub |
+| **[apptruth](https://github.com/mohmad-dev/apptruth)** | TypeScript / CI | Live production health and contract verifier | GitHub |
+| **[dataforge](https://github.com/mohmad-dev/dataforge)** | TypeScript / CLI | Deterministic test-data generator with EN/AR locales | GitHub |
