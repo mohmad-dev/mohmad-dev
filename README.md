@@ -30,8 +30,8 @@ Open-source packages for Arabic/MENA **Laravel** and **Next.js / TypeScript** de
 | **[laravel-egypt-pay](https://github.com/mohmad-dev/laravel-egypt-pay)** | Laravel 10/11/12 | Unified Paymob, Fawry & Kashier adapter + `FakeDriver` | [Packagist](https://packagist.org/packages/mohmad-dev/laravel-egypt-pay) |
 | **[laravel-whatsapp-otp](https://github.com/mohmad-dev/laravel-whatsapp-otp)** | Laravel 10/11/12 | Hashed WhatsApp Cloud API OTPs with rate limiting | [Packagist](https://packagist.org/packages/mohmad-dev/laravel-whatsapp-otp) |
 | **[laravel-arabic-invoices](https://github.com/mohmad-dev/laravel-arabic-invoices)** | Laravel 10/11/12 | RTL Arabic HTML invoices & ZATCA Phase 1 TLV QR | [Packagist](https://packagist.org/packages/mohmad-dev/laravel-arabic-invoices) |
-| **[laravel-arabic-numbers](https://github.com/mohmad-dev/laravel-arabic-numbers)** | Laravel 10/11/12 | Arabic number & currency spelling (Tafqeet) | GitHub |
-| **[laravel-egypt-id](https://github.com/mohmad-dev/laravel-egypt-id)** | Laravel 10/11/12 | Egyptian 14-digit National ID validator & parser | GitHub |
+| **[laravel-arabic-numbers](https://github.com/mohmad-dev/laravel-arabic-numbers)** | Laravel 10/11/12 | Arabic number & currency spelling (Tafqeet) | [Packagist](https://packagist.org/packages/mohmad-dev/laravel-arabic-numbers) |
+| **[laravel-egypt-id](https://github.com/mohmad-dev/laravel-egypt-id)** | Laravel 10/11/12 | Egyptian 14-digit National ID validator & parser | [Packagist](https://packagist.org/packages/mohmad-dev/laravel-egypt-id) |
 | **[arabify-js](https://github.com/mohmad-dev/arabify-js)** | TypeScript / Next.js | Arabic normalization, digits, validation & SEO slugify | GitHub |
 | **[next-rtl-kit](https://github.com/mohmad-dev/next-rtl-kit)** | Next.js / React | `DirectionProvider`, Arab currency & Hijri date formatters | GitHub |
 | **[ar-faker](https://github.com/mohmad-dev/ar-faker)** | TypeScript | Deterministic Arabic fake data generator (8 Arab markets) | GitHub |
