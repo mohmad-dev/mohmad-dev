@@ -42,3 +42,23 @@ Open-source packages for Arabic/MENA **Laravel** and **Next.js / TypeScript** de
 | **[changeradar](https://github.com/mohmad-dev/changeradar)** | TypeScript / CI | Breaking-change and migration risk analyzer for Git diffs | GitHub |
 | **[apptruth](https://github.com/mohmad-dev/apptruth)** | TypeScript / CI | Live production health and contract verifier | GitHub |
 | **[dataforge](https://github.com/mohmad-dev/dataforge)** | TypeScript / CLI | Deterministic test-data generator with EN/AR locales | GitHub |
+
+
+## Install in 30 seconds (npm)
+
+```bash
+npm i -D @mohmad-dev/rtlguard        # RTL/bidi/i18n linter for Tailwind, Next.js & Blade
+npm i @mohmad-dev/egypt-id-js        # Egyptian National ID validator & parser
+npm i -D @mohmad-dev/shipproof       # pre-ship release-readiness gate for CI
+npm i -D @mohmad-dev/envpilot        # .env auditor: secret leaks & env drift
+npm i @mohmad-dev/arabify-js         # Arabic normalization, digits & search
+npm i @mohmad-dev/arabic-numbers-js  # Arabic number & currency spelling (Tafqeet)
+npm i @mohmad-dev/egypt-phone-js     # Egyptian mobile validation & carrier lookup
+npm i @mohmad-dev/zatca-qr-js        # ZATCA Phase 1 e-invoice TLV QR payloads
+npm i @mohmad-dev/paymob-kit         # Paymob HMAC verification & checkout helpers
+npm i -D @mohmad-dev/laravel-doctor  # Laravel project health checks
+```
+
+All packages: [npm @mohmad-dev](https://www.npmjs.com/org/mohmad-dev) · PHP/Laravel packages: [Packagist mohmad-dev](https://packagist.org/search/?q=mohmad-dev)
+
+Building Arabic/RTL, Egypt or MENA fintech features? Open an issue on any repo — happy to help.
