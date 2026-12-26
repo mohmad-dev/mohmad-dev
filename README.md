@@ -23,7 +23,7 @@ Open-source packages for Arabic/MENA **Laravel** and **Next.js / TypeScript** de
 
 | Package | Ecosystem | Purpose | Registry |
 | :--- | :--- | :--- | :--- |
-| **[rtlguard](https://github.com/mohmad-dev/rtlguard)** v1.7.0 | Next.js / Laravel / CI | Automated RTL, CSS logical-properties, and Arabic/MENA i18n linter for CI | [npm](https://www.npmjs.com/package/@mohmad-dev/rtlguard) |
+| **[rtlguard](https://github.com/mohmad-dev/rtlguard)** v1.8.0 | Next.js / Laravel / CI | Automated RTL, CSS logical-properties, and Arabic/MENA i18n linter for CI | [npm](https://www.npmjs.com/package/@mohmad-dev/rtlguard) |
 | **[bidi-guard](https://github.com/mohmad-dev/bidi-guard)** v0.4.0 | TypeScript / CI | Arabic i18n & bidi QA CLI: ar-vs-en locale drift, 6-form CLDR plurals, bidi isolate/punctuation bugs, digit consistency, and hardcoded UI strings | — |
 | **[envpilot](https://github.com/mohmad-dev/envpilot)** | Next.js / Laravel / CI | Zero-dependency `.env` config & secrets drift linter: Next.js exposure, drift vs `.env.example`, and Laravel config-cache traps | [npm](https://www.npmjs.com/package/@mohmad-dev/envpilot) |
 | **[shipproof](https://github.com/mohmad-dev/shipproof)** v1.2.0 | TypeScript / CI | Pre-ship release readiness checker: package metadata, secrets, changelog, engines, and lockfiles | [npm](https://www.npmjs.com/package/@mohmad-dev/shipproof) |
