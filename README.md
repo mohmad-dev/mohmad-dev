@@ -2,14 +2,16 @@
 
 **Software Engineer & Computer Science sophomore at Nahda University, Egypt.**
 
-I build Arabic/RTL SaaS products, ERP/CRM systems, clinic systems, and real-estate and e-commerce platforms with Laravel, Next.js, TypeScript, and PostgreSQL.
+I build Arabic/RTL SaaS products, ERP/CRM systems, clinic systems, and real-estate and e-commerce platforms with Laravel, Next.js, TypeScript, and PostgreSQL. I also maintain open-source packages for Arabic/MENA developers and contribute fixes upstream, mostly around RTL, bidi, and i18n correctness.
 
 🌐 Portfolio: https://portfolio-mohamed-marei-d284.vercel.app/
 
 ## Featured Projects
 
+- **[egypt-id-js](https://github.com/mohmad-dev/egypt-id-js)** v1.27.0 — Zero-dependency TypeScript parser & validator for 14-digit Egyptian National IDs (birth date, governorate in Arabic/English, gender, age, Eastern Arabic digits), with safe redaction. Built in the open with **20 external contributors** whose pull requests have been merged. [npm](https://www.npmjs.com/package/@mohmad-dev/egypt-id-js)
+- **[rtlguard](https://github.com/mohmad-dev/rtlguard)** v1.12.0 — Zero-dependency RTL, bidi & i18n linter for Tailwind CSS, Next.js/React, and Laravel Blade; catches physical `ml-`/`pl-`/`left-` classes, missing `dir`, and broken Arabic text in CI. [npm](https://www.npmjs.com/package/@mohmad-dev/rtlguard)
 - **[Excellence CRM/ERP](https://github.com/mohmad-dev/excellence-crm-erp-showcase)** — Business operations CRM/ERP showcase, verified by 79 PHPUnit tests.
-- **[AAFI Clinic SaaS](https://github.com/mohmad-dev/aafi-clinic-saas-showcase)** — Multi-tenant clinic management SaaS showcase.
+- **[Vita Clinic SaaS](https://github.com/mohmad-dev/aafi-clinic-saas-showcase)** (formerly AAFI) — Multi-tenant clinic management SaaS showcase.
 - **[Matrahi Real Estate](https://github.com/mohmad-dev/dara-real-estate)** — Real-estate platform, live at [matrahi.co190.com](https://matrahi.co190.com).
 - **[MagicOFit](https://github.com/mohmad-dev/magicofit)** — Bilingual Arabic/RTL e-commerce platform.
 
@@ -23,12 +25,12 @@ Open-source packages for Arabic/MENA **Laravel** and **Next.js / TypeScript** de
 
 | Package | Ecosystem | Purpose | Registry |
 | :--- | :--- | :--- | :--- |
+| **[egypt-id-js](https://github.com/mohmad-dev/egypt-id-js)** v1.27.0 | TypeScript | Egyptian National ID parser, validator, and safe redaction utility; 20 external contributors merged | [npm](https://www.npmjs.com/package/@mohmad-dev/egypt-id-js) |
 | **[rtlguard](https://github.com/mohmad-dev/rtlguard)** v1.12.0 | Next.js / Laravel / CI | Automated RTL, CSS logical-properties, and Arabic/MENA i18n linter for CI | [npm](https://www.npmjs.com/package/@mohmad-dev/rtlguard) |
 | **[bidi-guard](https://github.com/mohmad-dev/bidi-guard)** v0.5.0 | TypeScript / CI | Arabic i18n & bidi QA CLI: ar-vs-en locale drift, 6-form CLDR plurals, bidi isolate/punctuation bugs, digit consistency, and hardcoded UI strings | [npm](https://www.npmjs.com/package/@mohmad-dev/bidi-guard) |
 | **[envpilot](https://github.com/mohmad-dev/envpilot)** | Next.js / Laravel / CI | Zero-dependency `.env` config & secrets drift linter: Next.js exposure, drift vs `.env.example`, and Laravel config-cache traps | [npm](https://www.npmjs.com/package/@mohmad-dev/envpilot) |
 | **[shipproof](https://github.com/mohmad-dev/shipproof)** v1.3.0 | TypeScript / CI | Pre-ship release readiness checker: package metadata, secrets, changelog, engines, and lockfiles | [npm](https://www.npmjs.com/package/@mohmad-dev/shipproof) |
 | **[bug2fix](https://github.com/mohmad-dev/bug2fix)** | TypeScript / CLI | Stack trace parser, bug classifier, and fix-hint CLI for Node, Python, Laravel, and browser traces | [npm](https://www.npmjs.com/package/@mohmad-dev/bug2fix) |
-| **[egypt-id-js](https://github.com/mohmad-dev/egypt-id-js)** v1.27.0 | TypeScript | Egyptian National ID parser, validator, and safe redaction utility for TypeScript | [npm](https://www.npmjs.com/package/@mohmad-dev/egypt-id-js) |
 | **[arabify-js](https://github.com/mohmad-dev/arabify-js)** | TypeScript | Zero-dependency Arabic text normalization, Eastern digit conversion, and URL slug generation | [npm](https://www.npmjs.com/package/@mohmad-dev/arabify-js) |
 | **[webhook-verify](https://github.com/mohmad-dev/webhook-verify)** v1.0.3 | TypeScript / Edge | Web Crypto webhook signature verifier for Stripe, GitHub, and generic HMAC | [npm](https://www.npmjs.com/package/@mohmad-dev/webhook-verify) |
 | **[laravel-idempotency](https://github.com/mohmad-dev/laravel-idempotency)** | Laravel 10/11/12 | IETF `Idempotency-Key` middleware to prevent duplicate API requests | [Packagist](https://packagist.org/packages/mohmad-dev/laravel-idempotency) |
