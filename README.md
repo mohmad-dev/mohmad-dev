@@ -8,7 +8,7 @@ I build Arabic/RTL SaaS products, ERP/CRM systems, clinic systems, and real-esta
 
 ## Featured Projects
 
-- **[egypt-id-js](https://github.com/mohmad-dev/egypt-id-js)** v1.27.0 — Zero-dependency TypeScript parser & validator for 14-digit Egyptian National IDs (birth date, governorate in Arabic/English, gender, age, Eastern Arabic digits), with safe redaction. Built in the open with **20 external contributors** whose pull requests have been merged. [npm](https://www.npmjs.com/package/@mohmad-dev/egypt-id-js)
+- **[egypt-id-js](https://github.com/mohmad-dev/egypt-id-js)** v1.28.0 — Zero-dependency TypeScript parser & validator for 14-digit Egyptian National IDs (birth date, governorate in Arabic/English, gender, age, Eastern Arabic digits), with safe redaction. Built in the open with **20 external contributors** whose pull requests have been merged. [npm](https://www.npmjs.com/package/@mohmad-dev/egypt-id-js)
 - **[rtlguard](https://github.com/mohmad-dev/rtlguard)** v1.14.0 — Zero-dependency RTL, bidi & i18n linter for Tailwind CSS, Next.js/React, and Laravel Blade; catches physical `ml-`/`pl-`/`left-` classes, missing `dir`, and broken Arabic text in CI. [npm](https://www.npmjs.com/package/@mohmad-dev/rtlguard)
 - **[Excellence CRM/ERP](https://github.com/mohmad-dev/excellence-crm-erp-showcase)** — Business operations CRM/ERP showcase, verified by 79 PHPUnit tests.
 - **[Vita Clinic SaaS](https://github.com/mohmad-dev/aafi-clinic-saas-showcase)** (formerly AAFI) — Multi-tenant clinic management SaaS showcase.
@@ -25,7 +25,7 @@ Open-source packages for Arabic/MENA **Laravel** and **Next.js / TypeScript** de
 
 | Package | Ecosystem | Purpose | Registry |
 | :--- | :--- | :--- | :--- |
-| **[egypt-id-js](https://github.com/mohmad-dev/egypt-id-js)** v1.27.0 | TypeScript | Egyptian National ID parser, validator, and safe redaction utility; 20 external contributors merged | [npm](https://www.npmjs.com/package/@mohmad-dev/egypt-id-js) |
+| **[egypt-id-js](https://github.com/mohmad-dev/egypt-id-js)** v1.28.0 | TypeScript | Egyptian National ID parser, validator, and safe redaction utility; 20 external contributors merged | [npm](https://www.npmjs.com/package/@mohmad-dev/egypt-id-js) |
 | **[rtlguard](https://github.com/mohmad-dev/rtlguard)** v1.14.0 | Next.js / Laravel / CI | Automated RTL, CSS logical-properties, and Arabic/MENA i18n linter for CI | [npm](https://www.npmjs.com/package/@mohmad-dev/rtlguard) |
 | **[bidi-guard](https://github.com/mohmad-dev/bidi-guard)** v0.6.0 | TypeScript / CI | Arabic i18n & bidi QA CLI: ar-vs-en locale drift, 6-form CLDR plurals, bidi isolate/punctuation bugs, digit consistency, and hardcoded UI strings | [npm](https://www.npmjs.com/package/@mohmad-dev/bidi-guard) |
 | **[envpilot](https://github.com/mohmad-dev/envpilot)** | Next.js / Laravel / CI | Zero-dependency `.env` config & secrets drift linter: Next.js exposure, drift vs `.env.example`, and Laravel config-cache traps | [npm](https://www.npmjs.com/package/@mohmad-dev/envpilot) |
