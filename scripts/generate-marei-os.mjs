@@ -146,15 +146,11 @@ function renderDivider(div, mode) {
   </defs>
   <style>
     .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
-    .laser { animation: laser 5.2s ease-in-out infinite; }
-    @keyframes laser { 0% { transform: translateX(-220px); } 100% { transform: translateX(960px); } }
-    @media (prefers-reduced-motion: reduce) { .laser { animation: none !important; } }
   </style>
   <g clip-path="url(#dc_${div.id}_${mode})">
-    <!-- Base circuit hairline -->
+    <!-- Base circuit hairline + baked luminous laser trace (zero CPU repaint!) -->
     <line x1="0" y1="17" x2="920" y2="17" stroke="${c.divider}" stroke-width="1.2"/>
-    <!-- Animated laser pulse traveling along circuit line -->
-    <rect x="0" y="15.8" width="180" height="2.4" rx="1.2" fill="url(#dl_${div.id}_${mode})" class="laser"/>
+    <rect x="${(badgeW + 12).toFixed(0)}" y="15.8" width="240" height="2.4" rx="1.2" fill="url(#dl_${div.id}_${mode})"/>
 
     <!-- Left HUD Section Pill -->
     <rect x="0" y="4" width="${badgeW.toFixed(0)}" height="26" rx="7" fill="${c.panel}" stroke="${c.border}" stroke-width="1.1"/>
@@ -246,19 +242,17 @@ function renderTrophy(t, mode) {
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
-    .lev { animation: lev 3.8s ease-in-out infinite; animation-delay: ${t.delay}; }
-    .sheen { animation: sheen 7.2s ease-in-out infinite; animation-delay: ${t.delay}; }
-    @keyframes lev { 0%, 100% { transform: translate(162px, 18px); } 50% { transform: translate(162px, 13px); } }
-    @keyframes sheen { 0% { transform: translateX(-250px); } 30%, 100% { transform: translateX(260px); } }
-    @media (prefers-reduced-motion: reduce) { .lev, .sheen { animation: none !important; } }
   </style>
   <g clip-path="url(#trclip_${t.id}_${mode})">
     <rect x="0" y="0" width="222" height="142" fill="url(#trbg_${t.id}_${mode})"/>
     <rect x="0" y="0" width="222" height="142" fill="url(#trglow_${t.id}_${mode})"/>
     <rect x="0" y="0" width="222" height="3" fill="${accent}"/>
 
-    <!-- Floating 3D Holographic Trophy Crystal Emblem (Top Right) -->
-    <g transform="translate(162, 18)" class="lev">
+    <!-- Baked diagonal holographic glass reflection (zero CPU repaint!) -->
+    <polygon points="94,0 148,0 112,142 58,142" fill="url(#trsheen_${t.id}_${mode})"/>
+
+    <!-- 3D Holographic Trophy Crystal Emblem (Top Right) -->
+    <g transform="translate(162, 16)">
       <polygon points="22,0 42,18 22,42 2,18" fill="${accent}" fill-opacity="0.14" stroke="${accent}" stroke-width="1.1"/>
       <polygon points="22,0 42,18 22,18" fill="${accent}" fill-opacity="0.72"/>
       <polygon points="22,0 2,18 22,18" fill="${accent}" fill-opacity="0.34"/>
@@ -280,9 +274,6 @@ function renderTrophy(t, mode) {
     <rect x="14" y="114" width="84" height="19" rx="9.5" fill="${c.pillBg}" stroke="${c.green}" stroke-opacity="0.45" stroke-width="0.9"/>
     <text x="56" y="126.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="${c.pillText}">MERGED ✓</text>
     <text x="208" y="126.5" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="${accent}">${esc(t.pr)} ↗</text>
-
-    <!-- Diagonal holographic sheen -->
-    <polygon points="0,0 56,0 20,142 -36,142" fill="url(#trsheen_${t.id}_${mode})" class="sheen"/>
   </g>
   <rect x="1" y="1" width="220" height="140" rx="13" fill="none" stroke="${c.border}" stroke-width="1.15"/>
 </svg>
@@ -311,6 +302,8 @@ function renderXrayMatrahi(mode) {
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
+    @keyframes spinCore { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { circle { animation: none !important; } }
   </style>
   <g clip-path="url(#xmClip_${mode})">
     <rect x="0" y="0" width="920" height="224" fill="url(#xmBg_${mode})"/>
@@ -392,6 +385,8 @@ function renderXrayShipproof(mode) {
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
+    @keyframes spinCore { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { circle { animation: none !important; } }
   </style>
   <g clip-path="url(#xsClip_${mode})">
     <rect x="0" y="0" width="920" height="200" fill="url(#xsBg_${mode})"/>
@@ -474,27 +469,30 @@ function renderEcosystemOrbit(mode) {
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
+    @keyframes spinCore { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { circle { animation: none !important; } }
   </style>
   <g clip-path="url(#eoClip_${mode})">
     <rect x="0" y="0" width="920" height="280" fill="url(#eoBg_${mode})"/>
     <rect x="0" y="0" width="920" height="280" fill="url(#eoCore_${mode})"/>
     <rect x="0" y="0" width="920" height="2.5" fill="${c.teal}"/>
 
-    <!-- 3D Perspective Tilted Orbital Rings -->
-    <path id="orbInner" d="M 320 144 A 140 46 0 1 0 600 144 A 140 46 0 1 0 320 144" fill="none" stroke="${c.green}" stroke-opacity="0.48" stroke-width="1.2"/>
-    <path id="orbMid" d="M 210 144 A 250 76 0 1 0 710 144 A 250 76 0 1 0 210 144" fill="none" stroke="${c.cyan}" stroke-opacity="0.38" stroke-width="1.15" stroke-dasharray="5 4"/>
-    <path id="orbOuter" d="M 90 144 A 370 108 0 1 0 830 144 A 370 108 0 1 0 90 144" fill="none" stroke="${c.purple}" stroke-opacity="0.32" stroke-width="1.1" stroke-dasharray="3 5"/>
+    <!-- 3D Perspective Tilted Orbital Rings (Zero CPU animateMotion!) -->
+    <ellipse cx="460" cy="144" rx="140" ry="46" fill="none" stroke="${c.green}" stroke-opacity="0.50" stroke-width="1.2"/>
+    <ellipse cx="460" cy="144" rx="250" ry="76" fill="none" stroke="${c.cyan}" stroke-opacity="0.38" stroke-width="1.15" stroke-dasharray="5 4"/>
+    <ellipse cx="460" cy="144" rx="370" ry="108" fill="none" stroke="${c.purple}" stroke-opacity="0.32" stroke-width="1.1" stroke-dasharray="3 5"/>
 
-    <!-- Smoothly Orbiting 3D Ecosystem Satellites -->
-    <circle r="4.5" fill="${c.green}"><animateMotion dur="9s" repeatCount="indefinite"><mpath href="#orbInner"/></animateMotion></circle>
-    <circle r="4" fill="${c.cyan}"><animateMotion dur="14s" repeatCount="indefinite"><mpath href="#orbMid"/></animateMotion></circle>
-    <circle r="4" fill="${c.amber}"><animateMotion dur="14s" begin="-7s" repeatCount="indefinite"><mpath href="#orbMid"/></animateMotion></circle>
-    <circle r="4.5" fill="${c.purple}"><animateMotion dur="20s" repeatCount="indefinite"><mpath href="#orbOuter"/></animateMotion></circle>
-    <circle r="4" fill="${c.teal}"><animateMotion dur="20s" begin="-10s" repeatCount="indefinite"><mpath href="#orbOuter"/></animateMotion></circle>
+    <!-- Luminous Ecosystem Nodes on 3D Orbits -->
+    <circle cx="326" cy="132" r="4.8" fill="${c.green}"/>
+    <circle cx="594" cy="156" r="4.4" fill="${c.cyan}"/>
+    <circle cx="290" cy="90" r="4.6" fill="${c.purple}"/>
+    <circle cx="640" cy="92" r="4.6" fill="${c.amber}"/>
+    <circle cx="628" cy="198" r="4.4" fill="${c.teal}"/>
+    <circle cx="296" cy="200" r="4.4" fill="${c.green}"/>
 
-    <!-- Central Core Emblem -->
+    <!-- Central Core Emblem with 1 GPU-only rotating inner ring -->
     <circle cx="460" cy="144" r="46" fill="${c.panel}" stroke="${c.green}" stroke-width="1.5"/>
-    <circle cx="460" cy="144" r="38" fill="${c.green}" fill-opacity="0.08" stroke="${c.cyan}" stroke-opacity="0.4" stroke-dasharray="3 3"/>
+    <circle cx="460" cy="144" r="38" fill="${c.green}" fill-opacity="0.08" stroke="${c.cyan}" stroke-opacity="0.45" stroke-dasharray="4 4" style="transform-origin:460px 144px;animation:spinCore 22s linear infinite"/>
     <text x="460" y="139" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="${c.title}">MOHMAD-DEV</text>
     <text x="460" y="155" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="${c.green}">51 REPOS</text>
 

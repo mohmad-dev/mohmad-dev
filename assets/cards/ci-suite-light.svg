@@ -8,11 +8,6 @@
       <stop offset="0%" stop-color="#6D28D9" stop-opacity="0.10"/>
       <stop offset="100%" stop-color="#6D28D9" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="csheen_ci-suite_light" x1="0%" y1="0%" x2="100%" y2="30%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
     <clipPath id="cclip_ci-suite_light">
       <rect x="1" y="1" width="440" height="172" rx="13"/>
     </clipPath>
@@ -20,29 +15,16 @@
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
-    .float3d { animation: float3d 4.2s ease-in-out infinite; animation-delay: 3.3s; }
-    .pulse { animation: pulse 2.4s ease-in-out infinite; }
-    .sheen { animation: sheen 8.5s ease-in-out infinite; animation-delay: 3.3s; }
-    @keyframes float3d { 0%, 100% { transform: translate(344px, 28px); } 50% { transform: translate(344px, 22px); } }
-    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
-    @keyframes sheen { 0% { transform: translateX(-480px); } 30%, 100% { transform: translateX(480px); } }
-    @media (prefers-reduced-motion: reduce) {
-      .float3d, .pulse, .sheen { animation: none !important; }
-    }
   </style>
   <g clip-path="url(#cclip_ci-suite_light)">
     <rect x="0" y="0" width="442" height="174" fill="url(#cbg_ci-suite_light)"/>
     <rect x="0" y="0" width="442" height="174" fill="url(#cglow_ci-suite_light)"/>
-
-    <!-- Top signature accent hairline -->
     <rect x="0" y="0" width="442" height="3" fill="#6D28D9"/>
 
-    <!-- Top Tag & Live Indicator -->
-    <circle cx="24" cy="28" r="3.6" fill="#6D28D9" class="pulse"/>
+    <circle cx="24" cy="28" r="3.6" fill="#6D28D9"/>
     <text x="35" y="32" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#6D28D9">CI SAFETY · SARIF</text>
 
-    <!-- 3D Isometric Micro-Sculpture (Right Zone: x=344..418) -->
-    <g transform="translate(344, 28)" class="float3d">
+    <g transform="translate(344, 24)">
         <ellipse cx="36" cy="44" rx="34" ry="14" fill="none" stroke="#6D28D9" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="6 4"/>
         <polygon points="36,16 58,28 36,40 14,28" fill="#6D28D9" fill-opacity="0.82" stroke="#6D28D9" stroke-width="1"/>
         <polygon points="14,28 36,40 36,64 14,52" fill="#E2E8F0" stroke="#6D28D9" stroke-opacity="0.65" stroke-width="1"/>
@@ -50,20 +32,13 @@
         <path d="M29 44 L34 49 L45 37" fill="none" stroke="#6D28D9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
       </g>
 
-    <!-- Card Title (Left Zone: x=22..328) -->
     <text x="22" y="66" class="sans" font-size="19.5" font-weight="700" fill="#0F172A">ShipProof &amp; RTLGuard</text>
-
-    <!-- Concise 2-line Engineering Hook -->
     <text x="22" y="92" class="sans" font-size="12.5" fill="#334155">Zero-dep pre-ship SHA-256 release gate +</text>
     <text x="22" y="111" class="sans" font-size="12.5" fill="#334155">RTL, bidi, env &amp; migration safety CLIs.</text>
 
-    <!-- Bottom Stack & Live Link Bar -->
     <line x1="22" y1="132" x2="420" y2="132" stroke="#E2E8F0" stroke-width="1"/>
     <text x="22" y="154" class="mono" font-size="10" fill="#64748B">TypeScript CLI · GitHub Actions · SARIF · npm</text>
     <text x="420" y="154" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#6D28D9">11 CLI Tools · npm ↗</text>
-
-    <!-- Subtle Staggered Holographic Glass Sweep -->
-    <polygon points="0,0 90,0 40,174 -50,174" fill="url(#csheen_ci-suite_light)" class="sheen"/>
   </g>
   <rect x="1" y="1" width="440" height="172" rx="13" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
 </svg>

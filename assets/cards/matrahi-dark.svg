@@ -8,11 +8,6 @@
       <stop offset="0%" stop-color="#34D399" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="csheen_matrahi_dark" x1="0%" y1="0%" x2="100%" y2="30%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
     <clipPath id="cclip_matrahi_dark">
       <rect x="1" y="1" width="440" height="172" rx="13"/>
     </clipPath>
@@ -20,61 +15,36 @@
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
-    .float3d { animation: float3d 4.2s ease-in-out infinite; animation-delay: 0s; }
-    .pulse { animation: pulse 2.4s ease-in-out infinite; }
-    .sheen { animation: sheen 8.5s ease-in-out infinite; animation-delay: 0s; }
-    @keyframes float3d { 0%, 100% { transform: translate(344px, 28px); } 50% { transform: translate(344px, 22px); } }
-    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
-    @keyframes sheen { 0% { transform: translateX(-480px); } 30%, 100% { transform: translateX(480px); } }
-    @media (prefers-reduced-motion: reduce) {
-      .float3d, .pulse, .sheen { animation: none !important; }
-    }
   </style>
   <g clip-path="url(#cclip_matrahi_dark)">
     <rect x="0" y="0" width="442" height="174" fill="url(#cbg_matrahi_dark)"/>
     <rect x="0" y="0" width="442" height="174" fill="url(#cglow_matrahi_dark)"/>
-
-    <!-- Top signature accent hairline -->
     <rect x="0" y="0" width="442" height="3" fill="#34D399"/>
 
-    <!-- Top Tag & Live Indicator -->
-    <circle cx="24" cy="28" r="3.6" fill="#34D399" class="pulse"/>
+    <circle cx="24" cy="28" r="3.6" fill="#34D399"/>
     <text x="35" y="32" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#34D399">PRODUCTION · LIVE</text>
 
-    <!-- 3D Isometric Micro-Sculpture (Right Zone: x=344..418) -->
-    <g transform="translate(344, 30)" class="float3d">
-        <!-- Base isometric map grid diamond -->
+    <g transform="translate(344, 26)">
         <polygon points="36,78 72,60 36,42 0,60" fill="#34D399" fill-opacity="0.10" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
-        <!-- Back tall tower -->
         <polygon points="36,12 52,20 36,28 20,20" fill="#34D399" fill-opacity="0.88"/>
         <polygon points="20,20 36,28 36,64 20,56" fill="#0D1E2E" stroke="#34D399" stroke-opacity="0.55" stroke-width="0.9"/>
         <polygon points="52,20 36,28 36,64 52,56" fill="#13293D" stroke="#34D399" stroke-opacity="0.55" stroke-width="0.9"/>
-        <!-- Front-left medium tower -->
         <polygon points="22,36 34,42 22,48 10,42" fill="#34D399" fill-opacity="0.65"/>
         <polygon points="10,42 22,48 22,68 10,62" fill="#0D1E2E" stroke="#34D399" stroke-opacity="0.55" stroke-width="0.9"/>
         <polygon points="34,42 22,48 22,68 34,62" fill="#13293D" stroke="#34D399" stroke-opacity="0.55" stroke-width="0.9"/>
-        <!-- Front-right sleek tower -->
         <polygon points="50,30 62,36 50,42 38,36" fill="#34D399" fill-opacity="0.78"/>
         <polygon points="38,36 50,42 50,68 38,62" fill="#0D1E2E" stroke="#34D399" stroke-opacity="0.55" stroke-width="0.9"/>
         <polygon points="62,36 50,42 50,68 62,62" fill="#13293D" stroke="#34D399" stroke-opacity="0.55" stroke-width="0.9"/>
-        <!-- Pulsing floating beacon -->
-        <circle cx="36" cy="5" r="3.2" fill="#34D399" class="pulse"/>
+        <circle cx="36" cy="5" r="3.4" fill="#34D399"/>
       </g>
 
-    <!-- Card Title (Left Zone: x=22..328) -->
     <text x="22" y="66" class="sans" font-size="19.5" font-weight="700" fill="#F8FAFC">Matrahi Real Estate</text>
-
-    <!-- Concise 2-line Engineering Hook -->
     <text x="22" y="92" class="sans" font-size="12.5" fill="#CBD5E1">9-domain Laravel 13 modular monolith &amp; 3D</text>
     <text x="22" y="111" class="sans" font-size="12.5" fill="#CBD5E1">MapLibre spatial discovery + Flutter app.</text>
 
-    <!-- Bottom Stack & Live Link Bar -->
     <line x1="22" y1="132" x2="420" y2="132" stroke="#1A2939" stroke-width="1"/>
     <text x="22" y="154" class="mono" font-size="10" fill="#8298AE">Laravel 13 · PostgreSQL · 3D MapLibre · Flutter</text>
     <text x="420" y="154" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#34D399">matrahi.co190.com ↗</text>
-
-    <!-- Subtle Staggered Holographic Glass Sweep -->
-    <polygon points="0,0 90,0 40,174 -50,174" fill="url(#csheen_matrahi_dark)" class="sheen"/>
   </g>
   <rect x="1" y="1" width="440" height="172" rx="13" fill="none" stroke="#1E3044" stroke-width="1.2"/>
 </svg>

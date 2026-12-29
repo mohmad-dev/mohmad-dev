@@ -11,15 +11,11 @@
   </defs>
   <style>
     .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
-    .laser { animation: laser 5.2s ease-in-out infinite; }
-    @keyframes laser { 0% { transform: translateX(-220px); } 100% { transform: translateX(960px); } }
-    @media (prefers-reduced-motion: reduce) { .laser { animation: none !important; } }
   </style>
   <g clip-path="url(#dc_div-06_dark)">
-    <!-- Base circuit hairline -->
+    <!-- Base circuit hairline + baked luminous laser trace (zero CPU repaint!) -->
     <line x1="0" y1="17" x2="920" y2="17" stroke="#1A2939" stroke-width="1.2"/>
-    <!-- Animated laser pulse traveling along circuit line -->
-    <rect x="0" y="15.8" width="180" height="2.4" rx="1.2" fill="url(#dl_div-06_dark)" class="laser"/>
+    <rect x="281" y="15.8" width="240" height="2.4" rx="1.2" fill="url(#dl_div-06_dark)"/>
 
     <!-- Left HUD Section Pill -->
     <rect x="0" y="4" width="269" height="26" rx="7" fill="#080E16" stroke="#1E3044" stroke-width="1.1"/>

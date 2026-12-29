@@ -14,6 +14,8 @@
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
+    @keyframes spinCore { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { circle { animation: none !important; } }
   </style>
   <g clip-path="url(#xsClip_dark)">
     <rect x="0" y="0" width="920" height="200" fill="url(#xsBg_dark)"/>

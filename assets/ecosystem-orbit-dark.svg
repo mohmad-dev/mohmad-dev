@@ -16,27 +16,30 @@
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
+    @keyframes spinCore { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { circle { animation: none !important; } }
   </style>
   <g clip-path="url(#eoClip_dark)">
     <rect x="0" y="0" width="920" height="280" fill="url(#eoBg_dark)"/>
     <rect x="0" y="0" width="920" height="280" fill="url(#eoCore_dark)"/>
     <rect x="0" y="0" width="920" height="2.5" fill="#2DD4BF"/>
 
-    <!-- 3D Perspective Tilted Orbital Rings -->
-    <path id="orbInner" d="M 320 144 A 140 46 0 1 0 600 144 A 140 46 0 1 0 320 144" fill="none" stroke="#34D399" stroke-opacity="0.48" stroke-width="1.2"/>
-    <path id="orbMid" d="M 210 144 A 250 76 0 1 0 710 144 A 250 76 0 1 0 210 144" fill="none" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.15" stroke-dasharray="5 4"/>
-    <path id="orbOuter" d="M 90 144 A 370 108 0 1 0 830 144 A 370 108 0 1 0 90 144" fill="none" stroke="#A78BFA" stroke-opacity="0.32" stroke-width="1.1" stroke-dasharray="3 5"/>
+    <!-- 3D Perspective Tilted Orbital Rings (Zero CPU animateMotion!) -->
+    <ellipse cx="460" cy="144" rx="140" ry="46" fill="none" stroke="#34D399" stroke-opacity="0.50" stroke-width="1.2"/>
+    <ellipse cx="460" cy="144" rx="250" ry="76" fill="none" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.15" stroke-dasharray="5 4"/>
+    <ellipse cx="460" cy="144" rx="370" ry="108" fill="none" stroke="#A78BFA" stroke-opacity="0.32" stroke-width="1.1" stroke-dasharray="3 5"/>
 
-    <!-- Smoothly Orbiting 3D Ecosystem Satellites -->
-    <circle r="4.5" fill="#34D399"><animateMotion dur="9s" repeatCount="indefinite"><mpath href="#orbInner"/></animateMotion></circle>
-    <circle r="4" fill="#38BDF8"><animateMotion dur="14s" repeatCount="indefinite"><mpath href="#orbMid"/></animateMotion></circle>
-    <circle r="4" fill="#FBBF24"><animateMotion dur="14s" begin="-7s" repeatCount="indefinite"><mpath href="#orbMid"/></animateMotion></circle>
-    <circle r="4.5" fill="#A78BFA"><animateMotion dur="20s" repeatCount="indefinite"><mpath href="#orbOuter"/></animateMotion></circle>
-    <circle r="4" fill="#2DD4BF"><animateMotion dur="20s" begin="-10s" repeatCount="indefinite"><mpath href="#orbOuter"/></animateMotion></circle>
+    <!-- Luminous Ecosystem Nodes on 3D Orbits -->
+    <circle cx="326" cy="132" r="4.8" fill="#34D399"/>
+    <circle cx="594" cy="156" r="4.4" fill="#38BDF8"/>
+    <circle cx="290" cy="90" r="4.6" fill="#A78BFA"/>
+    <circle cx="640" cy="92" r="4.6" fill="#FBBF24"/>
+    <circle cx="628" cy="198" r="4.4" fill="#2DD4BF"/>
+    <circle cx="296" cy="200" r="4.4" fill="#34D399"/>
 
-    <!-- Central Core Emblem -->
+    <!-- Central Core Emblem with 1 GPU-only rotating inner ring -->
     <circle cx="460" cy="144" r="46" fill="#080E16" stroke="#34D399" stroke-width="1.5"/>
-    <circle cx="460" cy="144" r="38" fill="#34D399" fill-opacity="0.08" stroke="#38BDF8" stroke-opacity="0.4" stroke-dasharray="3 3"/>
+    <circle cx="460" cy="144" r="38" fill="#34D399" fill-opacity="0.08" stroke="#38BDF8" stroke-opacity="0.45" stroke-dasharray="4 4" style="transform-origin:460px 144px;animation:spinCore 22s linear infinite"/>
     <text x="460" y="139" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#F8FAFC">MOHMAD-DEV</text>
     <text x="460" y="155" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#34D399">51 REPOS</text>
 

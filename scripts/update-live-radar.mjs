@@ -176,11 +176,9 @@ function renderRadar(data, mode) {
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
-    .pulse { animation: pulse 2s ease-in-out infinite; }
-    .ekg-line { stroke-dasharray: 640; animation: ekgDraw 4.2s ease-in-out infinite; }
-    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
-    @keyframes ekgDraw { 0% { stroke-dashoffset: 640; } 55%, 100% { stroke-dashoffset: 0; } }
-    @media (prefers-reduced-motion: reduce) { .pulse, .ekg-line { animation: none !important; stroke-dashoffset: 0 !important; } }
+    .radar-sweep { transform-origin: 0px 0px; animation: radarSpin 5.5s linear infinite; }
+    @keyframes radarSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .radar-sweep { animation: none !important; } }
   </style>
 
   <g clip-path="url(#rclip_${mode})">
@@ -195,17 +193,16 @@ function renderRadar(data, mode) {
       <line x1="-56" y1="0" x2="56" y2="0" stroke="${c.divider}" stroke-width="0.9"/>
       <line x1="0" y1="-56" x2="0" y2="56" stroke="${c.divider}" stroke-width="0.9"/>
 
-      <!-- Rotating radar sweep wedge -->
-      <g>
+      <!-- GPU-composited radar sweep wedge (zero SMIL CPU load!) -->
+      <g class="radar-sweep">
         <path d="M 0 0 L 0 -55 A 55 55 0 0 1 48 -27 Z" fill="url(#sweep_${mode})"/>
         <line x1="0" y1="0" x2="0" y2="-55" stroke="${c.green}" stroke-width="1.6"/>
-        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="4.8s" repeatCount="indefinite"/>
       </g>
 
       <!-- Live Radar Blips -->
-      <circle cx="24" cy="-22" r="3.2" fill="${c.green}" class="pulse"/>
-      <circle cx="-30" cy="14" r="2.6" fill="${c.cyan}" class="pulse"/>
-      <circle cx="16" cy="30" r="2.6" fill="${c.amber}" class="pulse"/>
+      <circle cx="24" cy="-22" r="3.2" fill="${c.green}"/>
+      <circle cx="-30" cy="14" r="2.6" fill="${c.cyan}"/>
+      <circle cx="16" cy="30" r="2.6" fill="${c.amber}"/>
       <circle cx="0" cy="0" r="3.8" fill="${c.green}"/>
     </g>
     <text x="94" y="160" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="${c.green}">RADAR // ACTIVE</text>
@@ -223,13 +220,12 @@ function renderRadar(data, mode) {
     <line x1="212" y1="98" x2="596" y2="98" stroke="${c.divider}" stroke-width="0.8" stroke-dasharray="2 4"/>
     <line x1="212" y1="134" x2="596" y2="134" stroke="${c.divider}" stroke-width="1"/>
 
-    <!-- Waveform Area + Animated Pulse Stroke -->
+    <!-- Waveform Area + Crisp Static Luminous EKG Stroke (zero repaint lag!) -->
     <path d="${areaD}" fill="url(#ekgFill_${mode})"/>
-    <path d="${lineD}" fill="none" stroke="${c.green}" stroke-opacity="0.28" stroke-width="2"/>
-    <path d="${lineD}" fill="none" stroke="${c.green}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="ekg-line"/>
+    <path d="${lineD}" fill="none" stroke="${c.green}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
 
     <!-- Current Heartbeat Tip Dot -->
-    <circle cx="${lastPt[0].toFixed(1)}" cy="${lastPt[1].toFixed(1)}" r="4.2" fill="${c.cyan}" class="pulse"/>
+    <circle cx="${lastPt[0].toFixed(1)}" cy="${lastPt[1].toFixed(1)}" r="4.2" fill="${c.cyan}"/>
 
     <text x="212" y="155" class="mono" font-size="9" fill="${c.muted}">${esc(data.last30[0]?.date || "")}</text>
     <text x="404" y="155" text-anchor="middle" class="mono" font-size="9" fill="${c.dim}">12MO TOTAL: ${data.total12Mo.toLocaleString("en-US")} CONTRIBUTIONS</text>

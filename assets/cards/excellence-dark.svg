@@ -8,11 +8,6 @@
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="csheen_excellence_dark" x1="0%" y1="0%" x2="100%" y2="30%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
     <clipPath id="cclip_excellence_dark">
       <rect x="1" y="1" width="440" height="172" rx="13"/>
     </clipPath>
@@ -20,57 +15,34 @@
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
-    .float3d { animation: float3d 4.2s ease-in-out infinite; animation-delay: 1.1s; }
-    .pulse { animation: pulse 2.4s ease-in-out infinite; }
-    .sheen { animation: sheen 8.5s ease-in-out infinite; animation-delay: 1.1s; }
-    @keyframes float3d { 0%, 100% { transform: translate(344px, 28px); } 50% { transform: translate(344px, 22px); } }
-    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
-    @keyframes sheen { 0% { transform: translateX(-480px); } 30%, 100% { transform: translateX(480px); } }
-    @media (prefers-reduced-motion: reduce) {
-      .float3d, .pulse, .sheen { animation: none !important; }
-    }
   </style>
   <g clip-path="url(#cclip_excellence_dark)">
     <rect x="0" y="0" width="442" height="174" fill="url(#cbg_excellence_dark)"/>
     <rect x="0" y="0" width="442" height="174" fill="url(#cglow_excellence_dark)"/>
-
-    <!-- Top signature accent hairline -->
     <rect x="0" y="0" width="442" height="3" fill="#38BDF8"/>
 
-    <!-- Top Tag & Live Indicator -->
-    <circle cx="24" cy="28" r="3.6" fill="#38BDF8" class="pulse"/>
+    <circle cx="24" cy="28" r="3.6" fill="#38BDF8"/>
     <text x="35" y="32" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#38BDF8">PRODUCTION · 79 TESTS</text>
 
-    <!-- 3D Isometric Micro-Sculpture (Right Zone: x=344..418) -->
-    <g transform="translate(344, 30)" class="float3d">
-        <!-- Bottom cube -->
+    <g transform="translate(344, 26)">
         <polygon points="36,44 62,56 36,68 10,56" fill="#38BDF8" fill-opacity="0.22" stroke="#38BDF8" stroke-width="1"/>
         <polygon points="10,56 36,68 36,80 10,68" fill="#0D1E2E" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="0.9"/>
         <polygon points="62,56 36,68 36,80 62,68" fill="#13293D" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="0.9"/>
-        <!-- Middle cube -->
         <polygon points="36,26 62,38 36,50 10,38" fill="#38BDF8" fill-opacity="0.38" stroke="#38BDF8" stroke-width="1"/>
         <polygon points="10,38 36,50 36,60 10,48" fill="#0D1E2E" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="0.9"/>
         <polygon points="62,38 36,50 36,60 62,48" fill="#13293D" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="0.9"/>
-        <!-- Top lit cube -->
         <polygon points="36,8 62,20 36,32 10,20" fill="#38BDF8" fill-opacity="0.85" stroke="#38BDF8" stroke-width="1"/>
         <polygon points="10,20 36,32 36,42 10,30" fill="#0D1E2E" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="0.9"/>
         <polygon points="62,20 36,32 36,42 62,30" fill="#13293D" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="0.9"/>
       </g>
 
-    <!-- Card Title (Left Zone: x=22..328) -->
     <text x="22" y="66" class="sans" font-size="19.5" font-weight="700" fill="#F8FAFC">Excellence CRM &amp; ERP</text>
-
-    <!-- Concise 2-line Engineering Hook -->
     <text x="22" y="92" class="sans" font-size="12.5" fill="#CBD5E1">Full business operations CRM/ERP showcase</text>
     <text x="22" y="111" class="sans" font-size="12.5" fill="#CBD5E1">verified by 79 PHPUnit tests (323 asserts).</text>
 
-    <!-- Bottom Stack & Live Link Bar -->
     <line x1="22" y1="132" x2="420" y2="132" stroke="#1A2939" stroke-width="1"/>
     <text x="22" y="154" class="mono" font-size="10" fill="#8298AE">Laravel 13 · Filament 5.7 · PostgreSQL · PHPUnit</text>
     <text x="420" y="154" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#38BDF8">Live Admin Demo ↗</text>
-
-    <!-- Subtle Staggered Holographic Glass Sweep -->
-    <polygon points="0,0 90,0 40,174 -50,174" fill="url(#csheen_excellence_dark)" class="sheen"/>
   </g>
   <rect x="1" y="1" width="440" height="172" rx="13" fill="none" stroke="#1E3044" stroke-width="1.2"/>
 </svg>
