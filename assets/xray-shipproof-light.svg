@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 200" width="920" height="200" role="img" aria-label="ShipProof and RTLGuard Zero-Dependency CI Pipeline Animated X-Ray">
+  <defs>
+    <linearGradient id="xsBg_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <pattern id="xsGrid_light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#6D28D9" stroke-opacity="0.07" stroke-width="0.8"/>
+    </pattern>
+    <clipPath id="xsClip_light">
+      <rect x="1" y="1" width="918" height="198" rx="13"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
+  </style>
+  <g clip-path="url(#xsClip_light)">
+    <rect x="0" y="0" width="920" height="200" fill="url(#xsBg_light)"/>
+    <rect x="0" y="0" width="920" height="200" fill="url(#xsGrid_light)"/>
+    <rect x="0" y="0" width="920" height="2.5" fill="#6D28D9"/>
+
+    <text x="22" y="27" class="mono" font-size="10.5" font-weight="700" fill="#6D28D9">X-RAY PIPELINE // ZERO-DEPENDENCY CI SAFETY ENGINE (11 NPM CLIs)</text>
+    <text x="898" y="27" text-anchor="end" class="mono" font-size="10" fill="#475569">MIT · NODE.JS ZERO-DEPS · SARIF</text>
+    <line x1="22" y1="38" x2="898" y2="38" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Pipeline Circuit Lines -->
+    <path id="sFlow1" d="M 204 114 H 264" fill="none" stroke="#0284C7" stroke-width="1.6" stroke-dasharray="4 4"/>
+    <path id="sFlow2" d="M 604 114 H 664" fill="none" stroke="#059669" stroke-width="1.6" stroke-dasharray="4 4"/>
+
+    <circle r="3.8" fill="#0284C7"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#sFlow1"/></animateMotion></circle>
+    <circle r="3.8" fill="#059669"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#sFlow2"/></animateMotion></circle>
+
+    <!-- Stage 1: Trigger -->
+    <rect x="22" y="64" width="182" height="106" rx="10" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.55" stroke-width="1.1"/>
+    <text x="36" y="86" class="mono" font-size="9.5" font-weight="700" fill="#0284C7">STAGE 01 // INPUT</text>
+    <text x="36" y="108" class="sans" font-size="14" font-weight="700" fill="#0F172A">PR &amp; Release Diff</text>
+    <text x="36" y="128" class="mono" font-size="9.5" fill="#475569">git diff · .env · SQL</text>
+    <text x="36" y="144" class="mono" font-size="9.5" fill="#475569">TSX · Blade · Liquid</text>
+    <text x="36" y="160" class="mono" font-size="9.5" fill="#059669">Zero npm install wait</text>
+
+    <!-- Stage 2: Parallel Zero-Dep Analyzers -->
+    <rect x="264" y="56" width="340" height="122" rx="11" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.35"/>
+    <text x="434" y="76" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#6D28D9">STAGE 02 // PARALLEL STATIC ANALYZERS</text>
+    <rect x="278" y="88" width="150" height="36" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="288" y="104" class="mono" font-size="10" font-weight="700" fill="#059669">rtlguard · bidi-guard</text>
+    <text x="288" y="118" class="mono" font-size="8.8" fill="#475569">CSS logical &amp; Arabic i18n</text>
+
+    <rect x="440" y="88" width="150" height="36" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="450" y="104" class="mono" font-size="10" font-weight="700" fill="#B45309">envpilot · schemapilot</text>
+    <text x="450" y="118" class="mono" font-size="8.8" fill="#475569">Secret leaks &amp; SQL locks</text>
+
+    <rect x="278" y="132" width="150" height="36" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="288" y="148" class="mono" font-size="10" font-weight="700" fill="#0284C7">changeradar · apptruth</text>
+    <text x="288" y="162" class="mono" font-size="8.8" fill="#475569">Breaking diffs &amp; TLS check</text>
+
+    <rect x="440" y="132" width="150" height="36" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="450" y="148" class="mono" font-size="10" font-weight="700" fill="#E11D48">webhook-verify · bug2fix</text>
+    <text x="450" y="162" class="mono" font-size="8.8" fill="#475569">HMAC crypto &amp; traces</text>
+
+    <!-- Stage 3: Proof Output -->
+    <rect x="664" y="64" width="234" height="106" rx="10" fill="#FFFFFF" stroke="#059669" stroke-opacity="0.65" stroke-width="1.2"/>
+    <text x="678" y="86" class="mono" font-size="9.5" font-weight="700" fill="#059669">STAGE 03 // PROOF OUTPUT</text>
+    <text x="678" y="108" class="sans" font-size="14" font-weight="700" fill="#0F172A">SHA-256 Proof Receipt</text>
+    <text x="678" y="128" class="mono" font-size="9.5" fill="#475569">GitHub Code Scanning SARIF</text>
+    <text x="678" y="144" class="mono" font-size="9.5" fill="#475569">Signed Evidence Passport</text>
+    <rect x="678" y="151" width="112" height="14" rx="4" fill="#D1FAE5"/>
+    <text x="734" y="161" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#065F46">DOGFOODED WEEKLY ✓</text>
+  </g>
+  <rect x="1" y="1" width="918" height="198" rx="13" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+</svg>

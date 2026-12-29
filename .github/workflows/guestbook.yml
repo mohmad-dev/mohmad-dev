@@ -1,0 +1,56 @@
+name: Interactive Multiplayer Visitor Terminal
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  process-signal:
+    runs-on: ubuntu-latest
+    if: startsWith(github.event.issue.title, 'guestbook:') || startsWith(github.event.issue.title, 'endorse:')
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Update Guestbook & Endorsement Terminal SVGs
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+        run: node scripts/update-guestbook.mjs
+
+      - name: Commit & Push updated Terminal Log
+        run: |
+          if [ -n "$(git status --porcelain data/guestbook.json assets/guestbook-dark.svg assets/guestbook-light.svg)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/guestbook.json assets/guestbook-dark.svg assets/guestbook-light.svg
+            git commit -m "chore(terminal): record live visitor signal"
+            git pull --rebase origin main
+            git push
+          fi
+
+      - name: Confirm signal & close issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: `\`[MAREI OS // SIGNAL RECEIVED]\` Thanks @${context.payload.issue.user.login}! Your signal is now live on https://github.com/mohmad-dev`
+            });
+            await github.rest.issues.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              state: 'closed'
+            });

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" width="920" height="280" role="img" aria-label="mohmad-dev 3D Open-Source Ecosystem Orbital Map">
+  <defs>
+    <linearGradient id="eoBg_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <radialGradient id="eoCore_light" cx="50%" cy="52%" r="44%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.10"/>
+      <stop offset="55%" stop-color="#0284C7" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="eoClip_light">
+      <rect x="1" y="1" width="918" height="278" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
+  </style>
+  <g clip-path="url(#eoClip_light)">
+    <rect x="0" y="0" width="920" height="280" fill="url(#eoBg_light)"/>
+    <rect x="0" y="0" width="920" height="280" fill="url(#eoCore_light)"/>
+    <rect x="0" y="0" width="920" height="2.5" fill="#0D9488"/>
+
+    <!-- 3D Perspective Tilted Orbital Rings -->
+    <path id="orbInner" d="M 320 144 A 140 46 0 1 0 600 144 A 140 46 0 1 0 320 144" fill="none" stroke="#059669" stroke-opacity="0.48" stroke-width="1.2"/>
+    <path id="orbMid" d="M 210 144 A 250 76 0 1 0 710 144 A 250 76 0 1 0 210 144" fill="none" stroke="#0284C7" stroke-opacity="0.38" stroke-width="1.15" stroke-dasharray="5 4"/>
+    <path id="orbOuter" d="M 90 144 A 370 108 0 1 0 830 144 A 370 108 0 1 0 90 144" fill="none" stroke="#6D28D9" stroke-opacity="0.32" stroke-width="1.1" stroke-dasharray="3 5"/>
+
+    <!-- Smoothly Orbiting 3D Ecosystem Satellites -->
+    <circle r="4.5" fill="#059669"><animateMotion dur="9s" repeatCount="indefinite"><mpath href="#orbInner"/></animateMotion></circle>
+    <circle r="4" fill="#0284C7"><animateMotion dur="14s" repeatCount="indefinite"><mpath href="#orbMid"/></animateMotion></circle>
+    <circle r="4" fill="#B45309"><animateMotion dur="14s" begin="-7s" repeatCount="indefinite"><mpath href="#orbMid"/></animateMotion></circle>
+    <circle r="4.5" fill="#6D28D9"><animateMotion dur="20s" repeatCount="indefinite"><mpath href="#orbOuter"/></animateMotion></circle>
+    <circle r="4" fill="#0D9488"><animateMotion dur="20s" begin="-10s" repeatCount="indefinite"><mpath href="#orbOuter"/></animateMotion></circle>
+
+    <!-- Central Core Emblem -->
+    <circle cx="460" cy="144" r="46" fill="#FFFFFF" stroke="#059669" stroke-width="1.5"/>
+    <circle cx="460" cy="144" r="38" fill="#059669" fill-opacity="0.08" stroke="#0284C7" stroke-opacity="0.4" stroke-dasharray="3 3"/>
+    <text x="460" y="139" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#0F172A">MOHMAD-DEV</text>
+    <text x="460" y="155" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#059669">51 REPOS</text>
+
+    <!-- 4 Orbit Domain Node Callouts (Crisp Non-Overlapping Quadrants) -->
+    <!-- Top-Left: Zero-Dep CI CLIs -->
+    <rect x="24" y="24" width="218" height="72" rx="10" fill="#FFFFFF" stroke="#6D28D9" stroke-opacity="0.55" stroke-width="1.1"/>
+    <text x="36" y="43" class="mono" font-size="9.5" font-weight="700" fill="#6D28D9">ORBIT 01 · 11 NPM CI CLIs</text>
+    <text x="36" y="61" class="mono" font-size="10.5" font-weight="700" fill="#0F172A">shipproof · rtlguard</text>
+    <text x="36" y="78" class="mono" font-size="9.5" fill="#475569">bidi-guard · envpilot · bug2fix</text>
+
+    <!-- Top-Right: Laravel MENA Packagist -->
+    <rect x="678" y="24" width="218" height="72" rx="10" fill="#FFFFFF" stroke="#B45309" stroke-opacity="0.55" stroke-width="1.1"/>
+    <text x="690" y="43" class="mono" font-size="9.5" font-weight="700" fill="#B45309">ORBIT 02 · 11 LARAVEL PKGs</text>
+    <text x="690" y="61" class="mono" font-size="10.5" font-weight="700" fill="#0F172A">arabify · safemigrate</text>
+    <text x="690" y="78" class="mono" font-size="9.5" fill="#475569">egypt-pay · stateflow · idempotency</text>
+
+    <!-- Bottom-Left: TypeScript Arabic Toolkits -->
+    <rect x="24" y="184" width="218" height="72" rx="10" fill="#FFFFFF" stroke="#059669" stroke-opacity="0.55" stroke-width="1.1"/>
+    <text x="36" y="203" class="mono" font-size="9.5" font-weight="700" fill="#059669">ORBIT 03 · 11 TS TOOLKITS</text>
+    <text x="36" y="221" class="mono" font-size="10.5" font-weight="700" fill="#0F172A">egypt-id-js (20 contribs)</text>
+    <text x="36" y="238" class="mono" font-size="9.5" fill="#475569">arabic-kit · next-rtl-kit · ar-faker</text>
+
+    <!-- Bottom-Right: Production + AI/Security R&D -->
+    <rect x="678" y="184" width="218" height="72" rx="10" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.55" stroke-width="1.1"/>
+    <text x="690" y="203" class="mono" font-size="9.5" font-weight="700" fill="#0284C7">ORBIT 04 · APPS &amp; R&amp;D LAB</text>
+    <text x="690" y="221" class="mono" font-size="10.5" font-weight="700" fill="#0F172A">Matrahi · Excellence · Vita</text>
+    <text x="690" y="238" class="mono" font-size="9.5" fill="#475569">ACER AppSec · Z.A.C.K. · ACR</text>
+  </g>
+  <rect x="1" y="1" width="918" height="278" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+</svg>

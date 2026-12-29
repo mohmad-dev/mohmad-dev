@@ -1,35 +1,81 @@
 <div align="center">
 
+<!-- === HERO: THREE.JS 3D EGYPT-TO-GLOBAL OSS GLOBE (ANIMATED WEBP) === -->
 <a href="https://portfolio-mohamed-marei-d284.vercel.app/">
-  <img src="./assets/hero-3d.webp" alt="Mohamed Ahmed Marei — 3D Interactive Full-Stack Systems Architect & Open-Source Toolmaker" width="100%" />
+  <img src="./assets/hero-3d.webp" alt="Mohamed Ahmed Marei — MAREI OS v3.0 3D Egypt to Global Open-Source Globe" width="100%" />
 </a>
 
 <br/>
 
-<a href="https://github.com/mohmad-dev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=1100&color=34D399&center=true&vCenter=true&width=780&height=34&lines=%24+whoami+%E2%80%94+Systems-Minded+Full-Stack+Engineer+%26+OSS+Toolmaker;%24+git+log+--upstream+%E2%80%94+Merged+PRs+in+Apache+Superset%2C+Sentry+%26+Symfony;%24+npx+%40mohmad-dev%2Fshipproof+%E2%80%94+Zero-Dependency+CI+%26+MENA+Tooling;%24+gh+stats+--year+%E2%80%94+2%2C301+Contributions+%C2%B7+51+Original+Repos+%C2%B7+20+Contributors" alt="Typing Terminal Prompt" />
-</a>
+<!-- === UNIFIED MAREI OS GLASS NAVIGATION DOCK === -->
+<a href="https://portfolio-mohamed-marei-d284.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock/nav-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock/nav-portfolio-light.svg" /><img src="./assets/dock/nav-portfolio-dark.svg" alt="Portfolio Live" height="34" /></picture></a>&nbsp;<a href="https://matrahi.co190.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock/nav-matrahi-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock/nav-matrahi-light.svg" /><img src="./assets/dock/nav-matrahi-dark.svg" alt="Matrahi 3D Platform" height="34" /></picture></a>&nbsp;<a href="https://www.magicofit.shop"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock/nav-magicofit-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock/nav-magicofit-light.svg" /><img src="./assets/dock/nav-magicofit-dark.svg" alt="MagicOFit Store" height="34" /></picture></a>&nbsp;<a href="https://www.npmjs.com/~mohmad-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock/nav-npm-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock/nav-npm-light.svg" /><img src="./assets/dock/nav-npm-dark.svg" alt="npm CLIs" height="34" /></picture></a>&nbsp;<a href="https://packagist.org/packages/mohmad-dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock/nav-packagist-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock/nav-packagist-light.svg" /><img src="./assets/dock/nav-packagist-dark.svg" alt="Packagist Laravel OSS" height="34" /></picture></a>&nbsp;<a href="https://mohmad-dev.github.io/arabic-dev-wall/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock/nav-devwall-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock/nav-devwall-light.svg" /><img src="./assets/dock/nav-devwall-dark.svg" alt="Arabic Dev Wall" height="34" /></picture></a>
 
-<br/>
+<br/><br/>
 
-<a href="https://portfolio-mohamed-marei-d284.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE-059669?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://matrahi.co190.com"><img src="https://img.shields.io/badge/MATRAHI-LIVE_PLATFORM-0F172A?style=for-the-badge&logo=laravel&logoColor=34D399" alt="Matrahi Real Estate"/></a>
-<a href="https://www.magicofit.shop"><img src="https://img.shields.io/badge/MAGICOFIT-STORE-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=38BDF8" alt="MagicOFit"/></a>
-<a href="https://www.npmjs.com/~mohmad-dev"><img src="https://img.shields.io/badge/NPM-@MOHMAD--DEV-0F172A?style=for-the-badge&logo=npm&logoColor=FB7185" alt="npm"/></a>
-<a href="https://packagist.org/packages/mohmad-dev/"><img src="https://img.shields.io/badge/PACKAGIST-LARAVEL_OSS-0F172A?style=for-the-badge&logo=packagist&logoColor=FBBF24" alt="Packagist"/></a>
-<a href="https://mohmad-dev.github.io/arabic-dev-wall/"><img src="https://img.shields.io/badge/ARABIC_DEV_WALL-COMMUNITY-0F172A?style=for-the-badge&logo=githubpages&logoColor=A78BFA" alt="Arabic Dev Wall"/></a>
-
-</div>
-
----
-
-<div align="center">
-
+<!-- === 01 // 3D HOLOGRAPHIC UPSTREAM TROPHY VAULT === -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
-  <img alt="mohmad-dev verified neofetch terminal" src="./assets/terminal-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dividers/div-01-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/dividers/div-01-light.svg" />
+  <img src="./assets/dividers/div-01-dark.svg" alt="01 Upstream Trophy Vault" width="100%" />
 </picture>
+
+<table>
+<tr>
+<td width="25%" align="center">
+  <a href="https://github.com/apache/superset/pull/48689">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/trophies/superset-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/trophies/superset-light.svg" />
+      <img src="./assets/trophies/superset-dark.svg" alt="Apache Superset Merged PR #48689" width="100%" />
+    </picture>
+  </a>
+</td>
+<td width="25%" align="center">
+  <a href="https://github.com/getsentry/sentry/pull/135954">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/trophies/sentry-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/trophies/sentry-light.svg" />
+      <img src="./assets/trophies/sentry-dark.svg" alt="Sentry Merged PR #135954" width="100%" />
+    </picture>
+  </a>
+</td>
+<td width="25%" align="center">
+  <a href="https://github.com/symfony/symfony/pull/70623">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/trophies/symfony-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/trophies/symfony-light.svg" />
+      <img src="./assets/trophies/symfony-dark.svg" alt="Symfony Merged PR #70623" width="100%" />
+    </picture>
+  </a>
+</td>
+<td width="25%" align="center">
+  <a href="https://github.com/angular/angularfire/pull/3873">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/trophies/angularfire-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/trophies/angularfire-light.svg" />
+      <img src="./assets/trophies/angularfire-dark.svg" alt="AngularFire Merged PR #3873" width="100%" />
+    </picture>
+  </a>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- === 02 // LIVE CODING HEARTBEAT & SHIPPROOF PASSPORT === -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dividers/div-02-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/dividers/div-02-light.svg" />
+  <img src="./assets/dividers/div-02-dark.svg" alt="02 Live Coding Heartbeat" width="100%" />
+</picture>
+
+<a href="./.github/workflows/live-radar.yml">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/live-radar-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/live-radar-light.svg" />
+    <img src="./assets/live-radar-dark.svg" alt="Live Coding Heartbeat & EKG Radar" width="100%" />
+  </picture>
+</a>
 
 <br/>
 
@@ -37,38 +83,19 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/passport-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/passport-light.svg" />
-    <img alt="Live ShipProof Engineering Passport" src="./assets/passport-dark.svg" width="100%" />
+    <img src="./assets/passport-dark.svg" alt="Weekly Live ShipProof Engineering Passport" width="100%" />
   </picture>
 </a>
 
-</div>
+<br/><br/>
 
----
+<!-- === 03 // FLAGSHIP 3D SYSTEMS & ARCHITECTURE X-RAY === -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dividers/div-03-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/dividers/div-03-light.svg" />
+  <img src="./assets/dividers/div-03-dark.svg" alt="03 Flagship 3D Systems and X-Ray" width="100%" />
+</picture>
 
-### `01 // VERIFIED UPSTREAM ACHIEVEMENTS`
-
-<div align="center">
-
-<a href="https://github.com/apache/superset"><img src="https://img.shields.io/badge/APACHE_SUPERSET_(%E2%98%8576K)-MERGED_PR-0B1218?style=for-the-badge&logo=apachesuperset&logoColor=34D399" alt="Apache Superset Merged PR"/></a>
-<a href="https://github.com/getsentry/sentry"><img src="https://img.shields.io/badge/SENTRY_(%E2%98%8546K)-MERGED_PR-0B1218?style=for-the-badge&logo=sentry&logoColor=A78BFA" alt="Sentry Merged PR"/></a>
-<a href="https://github.com/symfony/symfony"><img src="https://img.shields.io/badge/SYMFONY_(%E2%98%8531K)-MERGED_PR-0B1218?style=for-the-badge&logo=symfony&logoColor=38BDF8" alt="Symfony Merged PR"/></a>
-<a href="https://github.com/angular/angularfire"><img src="https://img.shields.io/badge/ANGULARFIRE_(%E2%98%857.8K)-MERGED_PR-0B1218?style=for-the-badge&logo=firebase&logoColor=FBBF24" alt="AngularFire Merged PR"/></a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/CONTRIBUTIONS_(12MO)-2%2C301-059669?style=flat-square&logo=github&logoColor=white" alt="2301 Contributions"/>
-<img src="https://img.shields.io/badge/MERGED_PRS-48-0284C7?style=flat-square&logo=git&logoColor=white" alt="48 Merged PRs"/>
-<img src="https://img.shields.io/badge/ORIGINAL_REPOS-51-0F172A?style=flat-square&logo=github&logoColor=34D399" alt="51 Original Repos"/>
-<img src="https://img.shields.io/badge/EXTERNAL_CONTRIBUTORS_(EGYPT--ID--JS)-20_MERGED-B45309?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="20 External Contributors"/>
-<img src="https://img.shields.io/badge/TOTAL_FORKS-75-6D28D9?style=flat-square&logo=github&logoColor=white" alt="75 Forks"/>
-
-</div>
-
----
-
-### `02 // FLAGSHIP SYSTEMS & OPEN-SOURCE SHOWCASE`
-
-<div align="center">
 <table>
 <tr>
 <td width="50%" align="center">
@@ -131,24 +158,79 @@
 </td>
 </tr>
 </table>
+
 </div>
 
----
+<details>
+<summary><code>$ inspect --xray matrahi-9-domain-monolith</code> — Click to reveal animated data-flow architecture</summary>
+<br/>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/xray-matrahi-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/xray-matrahi-light.svg" />
+    <img src="./assets/xray-matrahi-dark.svg" alt="Matrahi 9-Domain Modular Monolith X-Ray Blueprint" width="100%" />
+  </picture>
+</div>
+</details>
 
-### `03 // RUN MY ZERO-DEPENDENCY CLIs IN 10 SECONDS`
+<details>
+<summary><code>$ inspect --xray shipproof-ci-pipeline</code> — Click to reveal animated zero-dep CI pipeline X-Ray</summary>
+<br/>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/xray-shipproof-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/xray-shipproof-light.svg" />
+    <img src="./assets/xray-shipproof-dark.svg" alt="ShipProof Zero-Dep CI Safety Engine X-Ray Blueprint" width="100%" />
+  </picture>
+</div>
+</details>
 
 ```bash
+# Run my zero-dependency TypeScript CLIs in 10 seconds
 npx @mohmad-dev/shipproof check .   # audit git, docs, secrets, CI & emit SHA-256 receipt
 npx @mohmad-dev/rtlguard            # catch ml-/pl-/left- & broken Arabic bidi in CI
-npx @mohmad-dev/envpilot            # detect .env drift & NEXT_PUBLIC_ secret leaks
+npx @mohmad-dev/envpilot            # detect .env drift, NEXT_PUBLIC_ & VITE_ secret leaks
 npx @mohmad-dev/bug2fix             # offline stack-trace parser & fix-plan generator
 ```
 
----
-
-### `04 // 3D CONTRIBUTION SKYLINE & LIVE SNAKE`
+<br/>
 
 <div align="center">
+
+<!-- === 04 // INTERACTIVE 3D MULTIPLAYER TERMINAL === -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dividers/div-04-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/dividers/div-04-light.svg" />
+  <img src="./assets/dividers/div-04-dark.svg" alt="04 Interactive Multiplayer Terminal" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
+  <img src="./assets/terminal-dark.svg" alt="MAREI OS 3D Rotating Cyber-Terminal" width="100%" />
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/guestbook-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/guestbook-light.svg" />
+  <img src="./assets/guestbook-dark.svg" alt="Live Multiplayer Visitor Terminal Log" width="100%" />
+</picture>
+
+<br/>
+
+<!-- 1-Click GitHub Actions Interactive Buttons -->
+<a href="https://github.com/mohmad-dev/mohmad-dev/issues/new?title=guestbook%3A+Hello+from+GitHub!&body=Just+submit+this+issue+to+sign+the+live+terminal+on+github.com%2Fmohmad-dev+—+GitHub+Actions+updates+the+README+and+closes+this+issue+automatically."><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock/act-sign-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock/act-sign-light.svg" /><img src="./assets/dock/act-sign-dark.svg" alt="Sign Live Terminal" height="34" /></picture></a>&nbsp;<a href="https://github.com/mohmad-dev/mohmad-dev/issues/new?title=endorse%3A+Laravel&body=Submit+this+issue+to+add+%2B1+Laravel+endorsement+automatically."><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock/act-laravel-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock/act-laravel-light.svg" /><img src="./assets/dock/act-laravel-dark.svg" alt="Endorse Laravel" height="34" /></picture></a>&nbsp;<a href="https://github.com/mohmad-dev/mohmad-dev/issues/new?title=endorse%3A+Next.js&body=Submit+this+issue+to+add+%2B1+Next.js+endorsement+automatically."><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock/act-nextjs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock/act-nextjs-light.svg" /><img src="./assets/dock/act-nextjs-dark.svg" alt="Endorse Next.js" height="34" /></picture></a>&nbsp;<a href="https://github.com/mohmad-dev/mohmad-dev/issues/new?title=endorse%3A+OSS+CLIs&body=Submit+this+issue+to+add+%2B1+OSS+CLIs+endorsement+automatically."><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock/act-oss-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock/act-oss-light.svg" /><img src="./assets/dock/act-oss-dark.svg" alt="Endorse OSS CLIs" height="34" /></picture></a>&nbsp;<a href="https://github.com/mohmad-dev/mohmad-dev/issues/new?title=endorse%3A+RTL%2FAR&body=Submit+this+issue+to+add+%2B1+RTL%2FAR+endorsement+automatically."><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock/act-rtl-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock/act-rtl-light.svg" /><img src="./assets/dock/act-rtl-dark.svg" alt="Endorse RTL and Arabic" height="34" /></picture></a>&nbsp;<a href="https://github.com/mohmad-dev/mohmad-dev/issues/new?title=endorse%3A+AppSec&body=Submit+this+issue+to+add+%2B1+AppSec+endorsement+automatically."><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock/act-sec-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/dock/act-sec-light.svg" /><img src="./assets/dock/act-sec-dark.svg" alt="Endorse AppSec" height="34" /></picture></a>
+
+<br/><br/>
+
+<!-- === 05 // 3D CONTRIBUTION SKYLINE & LIVE SNAKE === -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dividers/div-05-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/dividers/div-05-light.svg" />
+  <img src="./assets/dividers/div-05-dark.svg" alt="05 3D Contribution Skyline and Snake" width="100%" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
@@ -164,19 +246,32 @@ npx @mohmad-dev/bug2fix             # offline stack-trace parser & fix-plan gene
   <img alt="GitHub Contribution Graph Snake Animation" src="./assets/snk/github-snake-dark.svg" width="100%" />
 </picture>
 
+<br/><br/>
+
+<!-- === 06 // OPEN-SOURCE ECOSYSTEM ORBIT === -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dividers/div-06-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/dividers/div-06-light.svg" />
+  <img src="./assets/dividers/div-06-dark.svg" alt="06 Open-Source Ecosystem Orbit" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ecosystem-orbit-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/ecosystem-orbit-light.svg" />
+  <img src="./assets/ecosystem-orbit-dark.svg" alt="mohmad-dev 3D Open-Source Ecosystem Orbital Map" width="100%" />
+</picture>
+
 </div>
 
----
-
-### `05 // COMPLETE OPEN-SOURCE DIRECTORY`
+<br/>
 
 <details>
-<summary><code>$ ls ~/ci-safety-clis</code> — 11 zero-dependency TypeScript CI & release safety tools</summary>
+<summary><code>$ ls ~/ci-safety-clis</code> — 11 zero-dependency TypeScript CI &amp; release safety tools</summary>
 
 - [**`shipproof`**](https://github.com/mohmad-dev/shipproof) `v1.5.1` ([`npm`](https://www.npmjs.com/package/@mohmad-dev/shipproof)) — Pre-ship release readiness gate & verifiable SHA-256 proof receipts
 - [**`rtlguard`**](https://github.com/mohmad-dev/rtlguard) `v1.14.0` ([`npm`](https://www.npmjs.com/package/@mohmad-dev/rtlguard)) — RTL, CSS logical properties & bidi static linter for Tailwind, Next.js & Laravel
-- [**`bidi-guard`**](https://github.com/mohmad-dev/bidi-guard) `v0.6.0` ([`npm`](https://www.npmjs.com/package/@mohmad-dev/bidi-guard)) — Arabic i18n QA (`ar/en` locale drift, 6-form CLDR plurals, bidi isolates)
-- [**`envpilot`**](https://github.com/mohmad-dev/envpilot) ([`npm`](https://www.npmjs.com/package/@mohmad-dev/envpilot)) — `.env` secret-leak scanner, drift comparator & Laravel/Next.js config validator
+- [**`bidi-guard`**](https://github.com/mohmad-dev/bidi-guard) `v0.6.0` ([`npm`](https://www.npmjs.com/package/@mohmad-dev/bidi-guard)) — Arabic i18n QA (`ar/en` locale drift, Liquid templates, 6-form CLDR plurals, bidi isolates)
+- [**`envpilot`**](https://github.com/mohmad-dev/envpilot) ([`npm`](https://www.npmjs.com/package/@mohmad-dev/envpilot)) — `.env` secret-leak scanner, Vite/Next.js client exposure & config validator
 - [**`webhook-verify`**](https://github.com/mohmad-dev/webhook-verify) `v1.1.0` ([`npm`](https://www.npmjs.com/package/@mohmad-dev/webhook-verify)) — Web Crypto HMAC verification for Stripe, GitHub, Shopify, Slack & Edge
 - [**`bug2fix`**](https://github.com/mohmad-dev/bug2fix) ([`npm`](https://www.npmjs.com/package/@mohmad-dev/bug2fix)) — Offline stack-trace parser, bug classifier & fix-plan generator
 - [**`schemapilot`**](https://github.com/mohmad-dev/schemapilot) — Migration lock/downtime analyzer & drift detector (SQL, Prisma, Drizzle, Laravel)
@@ -188,7 +283,7 @@ npx @mohmad-dev/bug2fix             # offline stack-trace parser & fix-plan gene
 </details>
 
 <details>
-<summary><code>$ ls ~/mena-oss/laravel</code> — 11 Laravel / PHP production packages on Packagist & GitHub</summary>
+<summary><code>$ ls ~/mena-oss/laravel</code> — 11 Laravel / PHP production packages on Packagist &amp; GitHub</summary>
 
 - [**`arabify`**](https://github.com/mohmad-dev/arabify) · [**`arabic-helpers`**](https://github.com/mohmad-dev/arabic-helpers) `v0.3.0` · [**`laravel-safemigrate`**](https://github.com/mohmad-dev/laravel-safemigrate) · [**`laravel-idempotency`**](https://github.com/mohmad-dev/laravel-idempotency) · [**`laravel-stateflow`**](https://github.com/mohmad-dev/laravel-stateflow)
 - [**`laravel-egypt-pay`**](https://github.com/mohmad-dev/laravel-egypt-pay) · [**`laravel-whatsapp-otp`**](https://github.com/mohmad-dev/laravel-whatsapp-otp) · [**`laravel-arabic-invoices`**](https://github.com/mohmad-dev/laravel-arabic-invoices) · [**`laravel-arabic-numbers`**](https://github.com/mohmad-dev/laravel-arabic-numbers) · [**`laravel-egypt-id`**](https://github.com/mohmad-dev/laravel-egypt-id) · [**`laravel-sanctum-next-starter`**](https://github.com/mohmad-dev/laravel-sanctum-next-starter)
@@ -204,13 +299,13 @@ npx @mohmad-dev/bug2fix             # offline stack-trace parser & fix-plan gene
 
 </details>
 
----
+<br/>
 
 <div align="center">
 
 ```bash
-# open to architecture roles, open-source collaboration & Arabic/RTL engineering
-# starter issues -> https://github.com/search?q=user%3Amohmad-dev+label%3A%22good+first+issue%22+is%3Aopen&type=issues
+# MAREI OS v3.0 // Open to architecture roles, open-source collaboration & Arabic/RTL engineering
+# Starter issues -> https://github.com/search?q=user%3Amohmad-dev+label%3A%22good+first+issue%22+is%3Aopen&type=issues
 ```
 
 </div>

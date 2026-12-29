@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 142 36" width="142" height="36" role="img" aria-label="DEV WALL">
+  <defs>
+    <linearGradient id="dp_nav-devwall_dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080E16"/>
+      <stop offset="100%" stop-color="#0E1824"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
+  </style>
+  <rect x="0.8" y="0.8" width="140.4" height="34.4" rx="9" fill="url(#dp_nav-devwall_dark)" stroke="#1E3044" stroke-width="1.1"/>
+  <rect x="1" y="8" width="2.8" height="20" rx="1.4" fill="#2DD4BF"/>
+  <circle cx="14" cy="18" r="3" fill="#2DD4BF"/>
+  <text x="23" y="21.5" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.4" fill="#F8FAFC">DEV WALL</text>
+  <rect x="106.4" y="9.5" width="27.6" height="17" rx="5" fill="#2DD4BF" fill-opacity="0.14" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="0.8"/>
+  <text x="120.2" y="21" text-anchor="middle" class="mono" font-size="8.8" font-weight="700" fill="#2DD4BF">AR</text>
+</svg>

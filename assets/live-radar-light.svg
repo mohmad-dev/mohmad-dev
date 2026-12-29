@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 176" width="920" height="176" role="img" aria-label="Live Coding Heartbeat and EKG Radar (light)">
+  <defs>
+    <linearGradient id="rb_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="ekgFill_light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sweep_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="rclip_light">
+      <rect x="1" y="1" width="918" height="174" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
+    .pulse { animation: pulse 2s ease-in-out infinite; }
+    .ekg-line { stroke-dasharray: 640; animation: ekgDraw 4.2s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes ekgDraw { 0% { stroke-dashoffset: 640; } 55%, 100% { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .pulse, .ekg-line { animation: none !important; stroke-dashoffset: 0 !important; } }
+  </style>
+
+  <g clip-path="url(#rclip_light)">
+    <rect x="0" y="0" width="920" height="176" fill="url(#rb_light)"/>
+    <rect x="0" y="0" width="920" height="2.5" fill="#0284C7"/>
+
+    <!-- === LEFT ZONE: ROTATING LIVE TELEMETRY RADAR === -->
+    <g transform="translate(94, 88)">
+      <circle cx="0" cy="0" r="56" fill="#F8FAFC" stroke="#059669" stroke-opacity="0.32" stroke-width="1"/>
+      <circle cx="0" cy="0" r="38" fill="none" stroke="#059669" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 3"/>
+      <circle cx="0" cy="0" r="20" fill="none" stroke="#0284C7" stroke-opacity="0.25" stroke-width="1"/>
+      <line x1="-56" y1="0" x2="56" y2="0" stroke="#E2E8F0" stroke-width="0.9"/>
+      <line x1="0" y1="-56" x2="0" y2="56" stroke="#E2E8F0" stroke-width="0.9"/>
+
+      <!-- Rotating radar sweep wedge -->
+      <g>
+        <path d="M 0 0 L 0 -55 A 55 55 0 0 1 48 -27 Z" fill="url(#sweep_light)"/>
+        <line x1="0" y1="0" x2="0" y2="-55" stroke="#059669" stroke-width="1.6"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="4.8s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Live Radar Blips -->
+      <circle cx="24" cy="-22" r="3.2" fill="#059669" class="pulse"/>
+      <circle cx="-30" cy="14" r="2.6" fill="#0284C7" class="pulse"/>
+      <circle cx="16" cy="30" r="2.6" fill="#B45309" class="pulse"/>
+      <circle cx="0" cy="0" r="3.8" fill="#059669"/>
+    </g>
+    <text x="94" y="160" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#059669">RADAR // ACTIVE</text>
+
+    <!-- Vertical Divider 1 -->
+    <line x1="184" y1="20" x2="184" y2="156" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- === CENTER ZONE: REAL 30-DAY COMMIT EKG WAVEFORM === -->
+    <circle cx="214" cy="28" r="3.5" fill="#059669" class="pulse"/>
+    <text x="225" y="32" class="mono" font-size="10.5" font-weight="700" fill="#059669">30-DAY COMMIT EKG</text>
+    <text x="596" y="32" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#0284C7">7D: 1,186 · PEAK: 416/DAY</text>
+
+    <!-- Subtle EKG Baseline Grid -->
+    <line x1="212" y1="62" x2="596" y2="62" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2 4"/>
+    <line x1="212" y1="98" x2="596" y2="98" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2 4"/>
+    <line x1="212" y1="134" x2="596" y2="134" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Waveform Area + Animated Pulse Stroke -->
+    <path d="M212.0,134.0 L225.2,134.0 L238.5,134.0 L251.7,134.0 L265.0,126.0 L278.2,134.0 L291.4,127.3 L304.7,131.4 L317.9,125.2 L331.2,134.0 L344.4,132.3 L357.7,134.0 L370.9,134.0 L384.1,132.3 L397.4,130.0 L410.6,132.3 L423.9,134.0 L437.1,134.0 L450.3,134.0 L463.6,134.0 L476.8,127.3 L490.1,127.8 L503.3,132.3 L516.6,134.0 L529.8,111.4 L543.0,77.4 L556.3,62.0 L569.5,84.5 L582.8,108.5 L596.0,100.9 L596.0,134.0 L212.0,134.0 Z" fill="url(#ekgFill_light)"/>
+    <path d="M212.0,134.0 L225.2,134.0 L238.5,134.0 L251.7,134.0 L265.0,126.0 L278.2,134.0 L291.4,127.3 L304.7,131.4 L317.9,125.2 L331.2,134.0 L344.4,132.3 L357.7,134.0 L370.9,134.0 L384.1,132.3 L397.4,130.0 L410.6,132.3 L423.9,134.0 L437.1,134.0 L450.3,134.0 L463.6,134.0 L476.8,127.3 L490.1,127.8 L503.3,132.3 L516.6,134.0 L529.8,111.4 L543.0,77.4 L556.3,62.0 L569.5,84.5 L582.8,108.5 L596.0,100.9" fill="none" stroke="#059669" stroke-opacity="0.28" stroke-width="2"/>
+    <path d="M212.0,134.0 L225.2,134.0 L238.5,134.0 L251.7,134.0 L265.0,126.0 L278.2,134.0 L291.4,127.3 L304.7,131.4 L317.9,125.2 L331.2,134.0 L344.4,132.3 L357.7,134.0 L370.9,134.0 L384.1,132.3 L397.4,130.0 L410.6,132.3 L423.9,134.0 L437.1,134.0 L450.3,134.0 L463.6,134.0 L476.8,127.3 L490.1,127.8 L503.3,132.3 L516.6,134.0 L529.8,111.4 L543.0,77.4 L556.3,62.0 L569.5,84.5 L582.8,108.5 L596.0,100.9" fill="none" stroke="#059669" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="ekg-line"/>
+
+    <!-- Current Heartbeat Tip Dot -->
+    <circle cx="596.0" cy="100.9" r="4.2" fill="#0284C7" class="pulse"/>
+
+    <text x="212" y="155" class="mono" font-size="9" fill="#475569">2026-11-30</text>
+    <text x="404" y="155" text-anchor="middle" class="mono" font-size="9" fill="#94A3B8">12MO TOTAL: 2,304 CONTRIBUTIONS</text>
+    <text x="596" y="155" text-anchor="end" class="mono" font-size="9" fill="#059669">TODAY</text>
+
+    <!-- Vertical Divider 2 -->
+    <line x1="622" y1="20" x2="622" y2="156" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- === RIGHT ZONE: NOW BUILDING LIVE CARD === -->
+    <rect x="642" y="20" width="96" height="20" rx="10" fill="#D1FAE5" stroke="#059669" stroke-opacity="0.45"/>
+    <text x="690" y="33" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#065F46">NOW BUILDING</text>
+    <text x="898" y="33" text-anchor="end" class="mono" font-size="9.5" fill="#B45309">TypeScript</text>
+
+    <text x="642" y="68" class="sans" font-size="19" font-weight="800" fill="#0F172A">bidi-guard</text>
+    <text x="642" y="92" class="mono" font-size="10" fill="#475569">LATEST COMMIT:</text>
+    <text x="642" y="110" class="mono" font-size="10.2" fill="#0284C7">feat(source): scan Liquid templates (.liq…</text>
+
+    <line x1="642" y1="126" x2="898" y2="126" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="642" y="146" class="mono" font-size="9.5" fill="#475569">SYNCED: 29/12/2026, 22:06 EET</text>
+    <text x="642" y="161" class="mono" font-size="9" fill="#94A3B8">AUTO-UPDATED VIA GITHUB ACTIONS</text>
+  </g>
+  <rect x="1" y="1" width="918" height="174" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+</svg>

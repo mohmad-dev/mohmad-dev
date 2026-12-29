@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 222 142" width="222" height="142" role="img" aria-label="ANGULAR AngularFire PR #3873 Merged">
+  <defs>
+    <linearGradient id="trbg_angularfire_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <radialGradient id="trglow_angularfire_light" cx="82%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#B45309" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#B45309" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="trsheen_angularfire_light" x1="0%" y1="0%" x2="100%" y2="30%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="trclip_angularfire_light">
+      <rect x="1" y="1" width="220" height="140" rx="13"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
+    .lev { animation: lev 3.8s ease-in-out infinite; animation-delay: 3.9s; }
+    .sheen { animation: sheen 7.2s ease-in-out infinite; animation-delay: 3.9s; }
+    @keyframes lev { 0%, 100% { transform: translate(162px, 18px); } 50% { transform: translate(162px, 13px); } }
+    @keyframes sheen { 0% { transform: translateX(-250px); } 30%, 100% { transform: translateX(260px); } }
+    @media (prefers-reduced-motion: reduce) { .lev, .sheen { animation: none !important; } }
+  </style>
+  <g clip-path="url(#trclip_angularfire_light)">
+    <rect x="0" y="0" width="222" height="142" fill="url(#trbg_angularfire_light)"/>
+    <rect x="0" y="0" width="222" height="142" fill="url(#trglow_angularfire_light)"/>
+    <rect x="0" y="0" width="222" height="3" fill="#B45309"/>
+
+    <!-- Floating 3D Holographic Trophy Crystal Emblem (Top Right) -->
+    <g transform="translate(162, 18)" class="lev">
+      <polygon points="22,0 42,18 22,42 2,18" fill="#B45309" fill-opacity="0.14" stroke="#B45309" stroke-width="1.1"/>
+      <polygon points="22,0 42,18 22,18" fill="#B45309" fill-opacity="0.72"/>
+      <polygon points="22,0 2,18 22,18" fill="#B45309" fill-opacity="0.34"/>
+      <polygon points="2,18 22,18 22,42" fill="#E2E8F0" stroke="#B45309" stroke-opacity="0.55" stroke-width="0.8"/>
+      <polygon points="42,18 22,18 22,42" fill="#CBD5E1" stroke="#B45309" stroke-opacity="0.55" stroke-width="0.8"/>
+      <circle cx="22" cy="18" r="2.8" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Org + Star Count -->
+    <text x="16" y="26" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#475569">ANGULAR</text>
+    <text x="16" y="50" class="sans" font-size="18.5" font-weight="800" fill="#0F172A">AngularFire</text>
+    <text x="16" y="70" class="mono" font-size="11.5" font-weight="700" fill="#B45309">★ 7.8K</text>
+
+    <!-- Scope -->
+    <text x="16" y="94" class="sans" font-size="11" fill="#334155">@font-face Docs Fix</text>
+
+    <!-- Bottom Merged Stamp Bar -->
+    <line x1="14" y1="106" x2="208" y2="106" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="14" y="114" width="84" height="19" rx="9.5" fill="#D1FAE5" stroke="#059669" stroke-opacity="0.45" stroke-width="0.9"/>
+    <text x="56" y="126.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#065F46">MERGED ✓</text>
+    <text x="208" y="126.5" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#B45309">PR #3873 ↗</text>
+
+    <!-- Diagonal holographic sheen -->
+    <polygon points="0,0 56,0 20,142 -36,142" fill="url(#trsheen_angularfire_light)" class="sheen"/>
+  </g>
+  <rect x="1" y="1" width="220" height="140" rx="13" fill="none" stroke="#CBD5E1" stroke-width="1.15"/>
+</svg>

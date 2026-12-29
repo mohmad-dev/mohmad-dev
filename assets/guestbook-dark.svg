@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 184" width="920" height="184" role="img" aria-label="Interactive Multiplayer Visitor Terminal Log (dark)">
+  <defs>
+    <linearGradient id="gb_dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060B11"/>
+      <stop offset="100%" stop-color="#0B131E"/>
+    </linearGradient>
+    <clipPath id="gbclip_dark">
+      <rect x="1" y="1" width="918" height="182" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
+    .pulse { animation: pulse 2s ease-in-out infinite; }
+    .blink { animation: blink 1.1s steps(1, end) infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .pulse, .blink { animation: none !important; } }
+  </style>
+  <g clip-path="url(#gbclip_dark)">
+    <rect x="0" y="0" width="920" height="184" fill="url(#gb_dark)"/>
+    <rect x="0" y="0" width="920" height="2.5" fill="#FBBF24"/>
+
+    <!-- Header Bar -->
+    <circle cx="24" cy="27" r="3.6" fill="#34D399" class="pulse"/>
+    <text x="36" y="31" class="mono" font-size="11" font-weight="700" fill="#F8FAFC">MULTIPLAYER VISITOR LOG // LIVE GITHUB ACTIONS TERMINAL</text>
+    <rect x="752" y="16" width="146" height="22" rx="11" fill="#0B2920" stroke="#34D399" stroke-opacity="0.45"/>
+    <text x="825" y="30" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#6EE7B7">INTERACTIVE · OPEN</text>
+    <line x1="22" y1="46" x2="898" y2="46" stroke="#1A2939" stroke-width="1"/>
+
+    <!-- Live Visitor Log Stream -->
+    <text x="24" y="72" class="mono" font-size="10.5" fill="#4B6278">[2026-12-29]</text>
+    <text x="114" y="72" class="mono" font-size="10.5" font-weight="700" fill="#34D399">@mohmad-dev</text>
+    <text x="234" y="72" class="mono" font-size="10.5" fill="#38BDF8">❯</text>
+    <text x="248" y="72" class="mono" font-size="10.5" fill="#E2E8F0">MAREI OS v3.0 online — click Sign Terminal or +1 Endorse below!</text>
+    <text x="24" y="96" class="mono" font-size="10.5" fill="#4B6278">[auto-sync]</text>
+    <text x="114" y="96" class="mono" font-size="10.5" font-weight="700" fill="#FBBF24">@actions</text>
+    <text x="234" y="96" class="mono" font-size="10.5" fill="#38BDF8">❯</text>
+    <text x="248" y="96" class="mono" font-size="10.5" fill="#8298AE">Click Sign Terminal or +1 Vote below — updates README in ~15s!</text>
+
+    <!-- Live Waiting Prompt -->
+    <text x="24" y="124" class="mono" font-size="10" fill="#8298AE">❯ awaiting next visitor signal via 1-click button below</text>
+    <rect x="378" y="114" width="7.5" height="12.5" rx="1" fill="#34D399" class="blink"/>
+    <text x="898" y="124" text-anchor="end" class="mono" font-size="9.5" fill="#FBBF24">STACK ENDORSEMENTS (LIVE COUNTERS)</text>
+
+    <!-- Stack Endorsement Live Counters -->
+    <g>
+      <rect x="22" y="138" width="166" height="28" rx="7" fill="#080E16" stroke="#1A2939" stroke-width="1"/>
+      <circle cx="36" cy="152" r="3" fill="#FB7185"/>
+      <text x="47" y="155.5" class="mono" font-size="10.2" font-weight="700" fill="#F8FAFC">Laravel</text>
+      <rect x="138" y="143.5" width="42" height="17" rx="5" fill="#FB7185" fill-opacity="0.14"/>
+      <text x="159" y="155" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FB7185">+0</text>
+    </g>
+    <g>
+      <rect x="198" y="138" width="166" height="28" rx="7" fill="#080E16" stroke="#1A2939" stroke-width="1"/>
+      <circle cx="212" cy="152" r="3" fill="#38BDF8"/>
+      <text x="223" y="155.5" class="mono" font-size="10.2" font-weight="700" fill="#F8FAFC">Next.js</text>
+      <rect x="314" y="143.5" width="42" height="17" rx="5" fill="#38BDF8" fill-opacity="0.14"/>
+      <text x="335" y="155" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#38BDF8">+0</text>
+    </g>
+    <g>
+      <rect x="374" y="138" width="166" height="28" rx="7" fill="#080E16" stroke="#1A2939" stroke-width="1"/>
+      <circle cx="388" cy="152" r="3" fill="#A78BFA"/>
+      <text x="399" y="155.5" class="mono" font-size="10.2" font-weight="700" fill="#F8FAFC">OSS CLIs</text>
+      <rect x="490" y="143.5" width="42" height="17" rx="5" fill="#A78BFA" fill-opacity="0.14"/>
+      <text x="511" y="155" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#A78BFA">+0</text>
+    </g>
+    <g>
+      <rect x="550" y="138" width="166" height="28" rx="7" fill="#080E16" stroke="#1A2939" stroke-width="1"/>
+      <circle cx="564" cy="152" r="3" fill="#FBBF24"/>
+      <text x="575" y="155.5" class="mono" font-size="10.2" font-weight="700" fill="#F8FAFC">RTL/AR</text>
+      <rect x="666" y="143.5" width="42" height="17" rx="5" fill="#FBBF24" fill-opacity="0.14"/>
+      <text x="687" y="155" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FBBF24">+0</text>
+    </g>
+    <g>
+      <rect x="726" y="138" width="166" height="28" rx="7" fill="#080E16" stroke="#1A2939" stroke-width="1"/>
+      <circle cx="740" cy="152" r="3" fill="#2DD4BF"/>
+      <text x="751" y="155.5" class="mono" font-size="10.2" font-weight="700" fill="#F8FAFC">AppSec</text>
+      <rect x="842" y="143.5" width="42" height="17" rx="5" fill="#2DD4BF" fill-opacity="0.14"/>
+      <text x="863" y="155" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#2DD4BF">+0</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="918" height="182" rx="14" fill="none" stroke="#1E3044" stroke-width="1.2"/>
+</svg>
