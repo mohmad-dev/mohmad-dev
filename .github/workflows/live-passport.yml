@@ -1,0 +1,36 @@
+name: Live Engineering Passport
+
+on:
+  schedule:
+    - cron: "0 8 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  audit-and-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run ShipProof dogfood audit and live surface probes
+        run: node scripts/update-passport.mjs
+
+      - name: Commit updated Live Passport if changed
+        run: |
+          if [ -n "$(git status --porcelain README.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore(passport): refresh weekly ShipProof receipt and live probes"
+            git push
+          else
+            echo "No changes to README.md"
+          fi
