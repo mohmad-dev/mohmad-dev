@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 352" width="900" height="352" role="img" aria-label="mohmad-dev neofetch terminal (dark)">
+  <defs>
+    <linearGradient id="termBg_dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B10"/>
+      <stop offset="100%" stop-color="#0B1118"/>
+    </linearGradient>
+    <radialGradient id="termGlow_dark" cx="15%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="termClip_dark">
+      <rect x="1" y="1" width="898" height="350" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Menlo, Consolas, monospace; }
+    .blink { animation: blink 1.1s steps(1, end) infinite; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  </style>
+
+  <g clip-path="url(#termClip_dark)">
+    <rect x="0" y="0" width="900" height="352" fill="url(#termBg_dark)"/>
+    <rect x="0" y="0" width="900" height="352" fill="url(#termGlow_dark)"/>
+
+    <!-- Ghostty / Warp minimalist titlebar -->
+    <rect x="0" y="0" width="900" height="38" fill="#0E1620"/>
+    <line x1="0" y1="38" x2="900" y2="38" stroke="#1B2836" stroke-width="1"/>
+    <circle cx="22" cy="19" r="5" fill="#FF5F56"/>
+    <circle cx="40" cy="19" r="5" fill="#FFBD2E"/>
+    <circle cx="58" cy="19" r="5" fill="#27C93F"/>
+    <text x="450" y="23" text-anchor="middle" class="mono" font-size="11.5" fill="#7E93A8">ghostty — mohmad-dev@egypt: ~/ — neofetch --verified</text>
+
+    <!-- Left Pane: Sculptural Monogram & Live Signal -->
+    <rect x="24" y="56" width="224" height="272" rx="10" fill="#0A1017" stroke="#1B2836" stroke-width="1"/>
+
+    <!-- Geometric M// Emblem -->
+    <g transform="translate(66, 84)">
+      <polygon points="70,0 132,36 132,108 70,144 8,108 8,36" fill="none" stroke="#34D399" stroke-opacity="0.35" stroke-width="1.5"/>
+      <polygon points="70,12 122,42 122,102 70,132 18,102 18,42" fill="#34D399" fill-opacity="0.06" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+      <path d="M40 98 V48 L70 76 L100 48 V98" fill="none" stroke="#F8FAFC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="70" cy="76" r="4.5" fill="#34D399"/>
+    </g>
+
+    <text x="136" y="256" text-anchor="middle" class="mono" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F8FAFC">MOHMAD-DEV</text>
+    <text x="136" y="275" text-anchor="middle" class="mono" font-size="10.5" fill="#7E93A8">BENI SUEF · EGYPT</text>
+
+    <rect x="44" y="290" width="184" height="24" rx="12" fill="#0B2920" stroke="#34D399" stroke-opacity="0.4"/>
+    <text x="136" y="306" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#6EE7B7">2,301 CONTRIBS / YR</text>
+
+    <!-- Right Pane: Authentic Neofetch Header & Specs -->
+    <text x="278" y="72" class="mono" font-size="13" font-weight="700" fill="#34D399">mohmad-dev</text>
+    <text x="362" y="72" class="mono" font-size="13" fill="#4B6075">@</text>
+    <text x="374" y="72" class="mono" font-size="13" font-weight="700" fill="#38BDF8">production</text>
+    <text x="466" y="72" class="mono" font-size="11.5" fill="#7E93A8">// verified github graphql telemetry</text>
+    <rect x="744" y="59" width="8" height="15" rx="1" fill="#34D399" class="blink"/>
+    <line x1="278" y1="86" x2="872" y2="86" stroke="#1B2836" stroke-width="1" stroke-dasharray="3 3"/>
+
+    <text x="278" y="122" class="mono" font-size="11.5" font-weight="700" fill="#34D399">role</text><text x="352" y="122" class="mono" font-size="11.5" fill="#4B6075">:</text><text x="366" y="122" class="mono" font-size="11.5" font-weight="600" fill="#F8FAFC">Full-Stack Systems Engineer · Open-Source Toolmaker</text>
+    <text x="278" y="146" class="mono" font-size="11.5" font-weight="700" fill="#34D399">edu</text><text x="352" y="146" class="mono" font-size="11.5" fill="#4B6075">:</text><text x="366" y="146" class="mono" font-size="11.5"  fill="#E2E8F0">Computer Science · Nahda University, Egypt</text>
+    <text x="278" y="170" class="mono" font-size="11.5" font-weight="700" fill="#34D399">stack</text><text x="352" y="170" class="mono" font-size="11.5" fill="#4B6075">:</text><text x="366" y="170" class="mono" font-size="11.5"  fill="#38BDF8">Laravel 13 · Next.js 16 · TypeScript · PostgreSQL · Python · Flutter</text>
+    <text x="278" y="194" class="mono" font-size="11.5" font-weight="700" fill="#34D399">activity</text><text x="352" y="194" class="mono" font-size="11.5" fill="#4B6075">:</text><text x="366" y="194" class="mono" font-size="11.5" font-weight="600" fill="#34D399">2,301 contributions (12mo) · 976 commits · 48 merged PRs</text>
+    <text x="278" y="218" class="mono" font-size="11.5" font-weight="700" fill="#34D399">upstream</text><text x="352" y="218" class="mono" font-size="11.5" fill="#4B6075">:</text><text x="366" y="218" class="mono" font-size="11.5" font-weight="600" fill="#FBBF24">Apache Superset ★76k · Sentry ★46k · Symfony ★31k · AngularFire ★7.8k</text>
+    <text x="278" y="242" class="mono" font-size="11.5" font-weight="700" fill="#34D399">oss</text><text x="352" y="242" class="mono" font-size="11.5" fill="#4B6075">:</text><text x="366" y="242" class="mono" font-size="11.5"  fill="#E2E8F0">51 original repos · 75 forks · 20 merged contributors (egypt-id-js)</text>
+    <text x="278" y="266" class="mono" font-size="11.5" font-weight="700" fill="#34D399">publish</text><text x="352" y="266" class="mono" font-size="11.5" fill="#4B6075">:</text><text x="366" y="266" class="mono" font-size="11.5"  fill="#A78BFA">npm (@mohmad-dev/*) · Packagist (mohmad-dev/*) · MIT Zero-Deps</text>
+    <text x="278" y="290" class="mono" font-size="11.5" font-weight="700" fill="#34D399">shipped</text><text x="352" y="290" class="mono" font-size="11.5" fill="#4B6075">:</text><text x="366" y="290" class="mono" font-size="11.5"  fill="#E2E8F0">Matrahi · Excellence ERP (79 tests) · Vita Clinic · MagicOFit</text>
+
+    <line x1="278" y1="302" x2="872" y2="302" stroke="#1B2836" stroke-width="1"/>
+    <rect x="278" y="314" width="18" height="10" rx="2.5" fill="#34D399"/>
+    <rect x="302" y="314" width="18" height="10" rx="2.5" fill="#38BDF8"/>
+    <rect x="326" y="314" width="18" height="10" rx="2.5" fill="#FBBF24"/>
+    <rect x="350" y="314" width="18" height="10" rx="2.5" fill="#A78BFA"/>
+    <rect x="374" y="314" width="18" height="10" rx="2.5" fill="#FB7185"/>
+    <rect x="398" y="314" width="18" height="10" rx="2.5" fill="#7E93A8"/>
+    <rect x="422" y="314" width="18" height="10" rx="2.5" fill="#F8FAFC"/>
+    <text x="872" y="323" text-anchor="end" class="mono" font-size="10.5" fill="#7E93A8">MIT · zero-deps · evidence over assertions</text>
+  </g>
+
+  <rect x="1" y="1" width="898" height="350" rx="14" fill="none" stroke="#1E2D3D" stroke-width="1.2"/>
+</svg>

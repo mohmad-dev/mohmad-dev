@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 164" width="436" height="164" role="img" aria-label="Excellence CRM &amp; ERP">
+  <defs>
+    <linearGradient id="cbg_excellence_dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1017"/>
+      <stop offset="100%" stop-color="#0E1620"/>
+    </linearGradient>
+    <clipPath id="cclip_excellence_dark">
+      <rect x="1" y="1" width="434" height="162" rx="12"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
+  </style>
+  <g clip-path="url(#cclip_excellence_dark)">
+    <rect x="0" y="0" width="436" height="164" fill="url(#cbg_excellence_dark)"/>
+    <!-- Top signature accent hairline -->
+    <rect x="0" y="0" width="436" height="3" fill="#38BDF8"/>
+
+    <!-- Top Tag & Live Indicator -->
+    <circle cx="24" cy="28" r="3.5" fill="#38BDF8"/>
+    <text x="35" y="32" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#38BDF8">PRODUCTION · 79 TESTS</text>
+    <text x="414" y="32" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#7E93A8">Live Admin Demo ↗</text>
+
+    <!-- Card Title -->
+    <text x="22" y="64" class="sans" font-size="19" font-weight="700" fill="#F8FAFC">Excellence CRM &amp; ERP</text>
+
+    <!-- Concise 2-line Engineering Hook -->
+    <text x="22" y="88" class="sans" font-size="12.5" fill="#CBD5E1">Full business operations CRM/ERP showcase verified</text>
+    <text x="22" y="106" class="sans" font-size="12.5" fill="#CBD5E1">by 79 PHPUnit tests and 323 strict assertions.</text>
+
+    <!-- Bottom Stack Bar -->
+    <line x1="22" y1="126" x2="414" y2="126" stroke="#1B2836" stroke-width="1"/>
+    <text x="22" y="146" class="mono" font-size="10.5" fill="#7E93A8">Laravel 13 · Filament 5.7 · PostgreSQL · PHPUnit</text>
+  </g>
+  <rect x="1" y="1" width="434" height="162" rx="12" fill="none" stroke="#1E2D3D" stroke-width="1.1"/>
+</svg>
