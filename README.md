@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://portfolio-mohamed-marei-d284.vercel.app/">
-  <img src="./assets/banner-hero.jpg" alt="Mohamed Ahmed Marei — Full-Stack Systems Architect & Open-Source Toolmaker" width="100%" />
+  <img src="./assets/hero-3d.webp" alt="Mohamed Ahmed Marei — 3D Interactive Full-Stack Systems Architect & Open-Source Toolmaker" width="100%" />
 </a>
 
 <br/>
@@ -152,8 +152,8 @@ npx @mohmad-dev/bug2fix             # offline stack-trace parser & fix-plan gene
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg" />
-  <img alt="3D Isometric Contribution Skyline" src="./profile-3d-contrib/profile-night-green.svg" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+  <img alt="3D Animated Isometric Contribution Skyline" src="./profile-3d-contrib/profile-night-green.svg" width="100%" />
 </picture>
 
 <br/>
