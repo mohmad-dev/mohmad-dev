@@ -83,14 +83,14 @@ npx @mohmad-dev/bug2fix
 Automatically refreshed weekly via [GitHub Actions](.github/workflows/live-passport.yml) running my own `@mohmad-dev/shipproof` release gate against this repository and probing live deployed surfaces:
 
 <!-- LIVE_PASSPORT:START -->
-> **Dogfooded with [`@mohmad-dev/shipproof`](https://github.com/mohmad-dev/shipproof) v1.5.1** · Gate: **PASS** (7 warnings) · Commit: `36ce9d7` · SHA-256 Receipt: `9536853b038241dc` · Audited: `2026-12-29 UTC`
+> **Dogfooded with [`@mohmad-dev/shipproof`](https://github.com/mohmad-dev/shipproof) v1.5.1** · Gate: **PASS** (6 warnings) · Commit: `0d944e6` · SHA-256 Receipt: `1356a7fade846c78` · Audited: `2026-12-29 UTC`
 
 | Live Surface | Probe Status | Response |
 | :--- | :--- | :--- |
-| [Portfolio](https://portfolio-mohamed-marei-d284.vercel.app/) | Live (HTTP 200) | 269 ms |
-| [Matrahi Real Estate](https://matrahi.co190.com) | Live (HTTP 200) | 745 ms |
-| [MagicOFit Store](https://www.magicofit.shop) | Live (HTTP 200) | 1217 ms |
-| [Arabic Dev Wall](https://mohmad-dev.github.io/arabic-dev-wall/) | Live (HTTP 200) | 286 ms |
+| [Portfolio](https://portfolio-mohamed-marei-d284.vercel.app/) | Live (HTTP 200) | 145 ms |
+| [Matrahi Real Estate](https://matrahi.co190.com) | Live (HTTP 200) | 1451 ms |
+| [MagicOFit Store](https://www.magicofit.shop) | Live (HTTP 200) | 1137 ms |
+| [Arabic Dev Wall](https://mohmad-dev.github.io/arabic-dev-wall/) | Live (HTTP 200) | 171 ms |
 <!-- LIVE_PASSPORT:END -->
 
 ---
