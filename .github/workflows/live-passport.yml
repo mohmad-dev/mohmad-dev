@@ -20,17 +20,17 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Run ShipProof dogfood audit and live surface probes
+      - name: Run ShipProof dogfood audit and regenerate Live Passport SVGs
         run: node scripts/update-passport.mjs
 
-      - name: Commit updated Live Passport if changed
+      - name: Commit updated Live Passport SVGs if changed
         run: |
-          if [ -n "$(git status --porcelain README.md)" ]; then
+          if [ -n "$(git status --porcelain assets/passport-dark.svg assets/passport-light.svg)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add README.md
+            git add assets/passport-dark.svg assets/passport-light.svg
             git commit -m "chore(passport): refresh weekly ShipProof receipt and live probes"
             git push
           else
-            echo "No changes to README.md"
+            echo "No changes to Live Passport SVGs"
           fi

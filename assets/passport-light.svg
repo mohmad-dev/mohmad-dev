@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 94" width="900" height="94" role="img" aria-label="Live ShipProof Engineering Passport (light)">
+  <style>
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace; }
+  </style>
+  <rect x="1" y="1" width="898" height="92" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+  <path d="M11 1 H889 Q899 1 899 11 V39 H1 V11 Q1 1 11 1 Z" fill="#ECFDF5"/>
+  <line x1="1" y1="39" x2="899" y2="39" stroke="#CBD5E1" stroke-width="1"/>
+
+  <text x="24" y="24" class="mono" font-size="11.5" font-weight="700" fill="#059669">$</text>
+  <text x="38" y="24" class="mono" font-size="11.5" fill="#0F172A">npx @mohmad-dev/shipproof check .</text>
+
+  <rect x="292" y="10" width="58" height="20" rx="5" fill="#D1FAE5" stroke="#059669" stroke-opacity="0.45"/>
+  <text x="321" y="24" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#065F46">PASS</text>
+
+  <text x="364" y="24" class="mono" font-size="11" fill="#475569">v1.5.1 · sha256:d99e9d6e5ac0e9 · @bc72208</text>
+  <text x="876" y="24" text-anchor="end" class="mono" font-size="10.5" fill="#475569">2026-12-29 UTC</text>
+
+  <g>
+    <rect x="24" y="52" width="201" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="38" cy="66" r="3.5" fill="#059669"/>
+    <text x="49" y="70" class="mono" font-size="11" font-weight="600" fill="#0F172A">Portfolio</text>
+    <text x="215" y="70" text-anchor="end" class="mono" font-size="10.5" fill="#475569">200 · 1760ms</text>
+    <rect x="241" y="52" width="201" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="255" cy="66" r="3.5" fill="#059669"/>
+    <text x="266" y="70" class="mono" font-size="11" font-weight="600" fill="#0F172A">Matrahi</text>
+    <text x="432" y="70" text-anchor="end" class="mono" font-size="10.5" fill="#475569">200 · 2288ms</text>
+    <rect x="458" y="52" width="201" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="472" cy="66" r="3.5" fill="#059669"/>
+    <text x="483" y="70" class="mono" font-size="11" font-weight="600" fill="#0F172A">MagicOFit</text>
+    <text x="649" y="70" text-anchor="end" class="mono" font-size="10.5" fill="#475569">200 · 3003ms</text>
+    <rect x="675" y="52" width="201" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="689" cy="66" r="3.5" fill="#059669"/>
+    <text x="700" y="70" class="mono" font-size="11" font-weight="600" fill="#0F172A">DevWall</text>
+    <text x="866" y="70" text-anchor="end" class="mono" font-size="10.5" fill="#475569">200 · 1839ms</text>
+  </g>
+</svg>
